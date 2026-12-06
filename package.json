@@ -9,7 +9,7 @@
     "watch": "tsc --watch",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.cjs",
-    "check": "npm run validate:curriculum && npm test && npm run typecheck && npm run typecheck:curriculum && npm run typecheck:sw && npm run typecheck:online && npm run build && npm run build:curriculum && npm run build:sw && npm run build:online && npm run typecheck:study && npm run build:study",
+    "check": "npm run validate:curriculum && npm test && npm run typecheck && npm run typecheck:curriculum && npm run typecheck:sw && npm run typecheck:online && npm run build && npm run build:curriculum && npm run build:sw && npm run build:online && npm run typecheck:study && npm run build:study && npm run validate:search",
     "build:curriculum": "tsc --project tsconfig.curriculum.json",
     "typecheck:curriculum": "tsc --project tsconfig.curriculum.json --noEmit",
     "validate:curriculum": "node scripts/validate-curricula.cjs",
@@ -20,7 +20,9 @@
     "build:online": "tsc --project tsconfig.online.json && node scripts/copy-online.cjs",
     "audit:html": "node scripts/report-html-lint.cjs",
     "build:study": "tsc --project tsconfig.study.json",
-    "typecheck:study": "tsc --project tsconfig.study.json --noEmit"
+    "typecheck:study": "tsc --project tsconfig.study.json --noEmit",
+    "build:search": "node scripts/build-concept-index.cjs",
+    "validate:search": "node scripts/build-concept-index.cjs --check"
   },
   "repository": {
     "type": "git",
