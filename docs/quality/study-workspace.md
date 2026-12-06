@@ -24,3 +24,5 @@ The global search page now fetches the concept index only when a learner searche
 
 ## Homepage integrity
 Removed unsupported learner testimonials, unverified numeric marketing metrics and a localStorage-only email signup that did not actually subscribe users. Replaced the metrics block with three educational workflows linking to implemented pages. Core reading is described as static-first, acknowledging that some optional editors and demonstrations require network access.
+
+Homepage mobile navigation now maintains `aria-expanded`, identifies the controlled panel, supports Escape to close and restores keyboard focus. A responsive browser regression test covers the interaction.

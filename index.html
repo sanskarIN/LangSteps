@@ -1961,7 +1961,7 @@
                     Sanskar</a>
             </div>
 
-            <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu">
+            <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     stroke-linecap="round" stroke-linejoin="round">
                     <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -2836,14 +2836,19 @@ for step in topics:
         const mobileNav = document.getElementById('mobileNav');
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
+        const setMobileOpen = (open) => {
+            mobileNav.classList.toggle('active', open);
+            mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        };
         mobileMenuBtn.addEventListener('click', () => {
-            mobileNav.classList.toggle('active');
+            setMobileOpen(!mobileNav.classList.contains('active'));
         });
-
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileNav.classList.remove('active');
-            });
+        mobileLinks.forEach(link => link.addEventListener('click', () => setMobileOpen(false)));
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && mobileNav.classList.contains('active')) {
+                setMobileOpen(false);
+                mobileMenuBtn.focus();
+            }
         });
 
         // Scroll Events (Navbar styling, Scroll-To-Top)

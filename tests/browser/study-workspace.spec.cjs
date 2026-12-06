@@ -47,3 +47,17 @@ test('source-backed concept search navigates to a real legacy lesson', async ({p
   await results.first().locator('a').click();
   await expect(page).toHaveURL(/\/Rust\/index\.html#rust-/);
 });
+
+test('mobile homepage navigation exposes expanded state and returns keyboard focus', async ({page}) => {
+  await page.setViewportSize({width:390,height:820});
+  await page.goto('index.html');
+  const trigger=page.locator('#mobileMenuBtn');
+  const mobile=page.locator('#mobileNav');
+  await expect(trigger).toHaveAttribute('aria-expanded','false');
+  await trigger.click();
+  await expect(trigger).toHaveAttribute('aria-expanded','true');
+  await expect(mobile).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(mobile).toBeHidden();
+  await expect(trigger).toBeFocused();
+});
