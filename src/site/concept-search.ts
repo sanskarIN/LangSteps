@@ -31,7 +31,7 @@
     function load(): void {
         if (loading || entries || failed)
             return;
-        count.textContent = 'Loading indexed concepts…';
+        count!.textContent = 'Loading indexed concepts…';
         loading = fetch('site/concept-index.json')
             .then(response => {
                 if (!response.ok)
@@ -44,28 +44,28 @@
             })
             .catch(() => {
                 failed = true;
-                count.textContent = 'Concept search is currently unavailable. Guided lessons and other search results remain accessible.';
+                count!.textContent = 'Concept search is currently unavailable. Guided lessons and other search results remain accessible.';
             })
             .finally(() => { loading = null; });
     }
     function render(): void {
-        const query = search.value.trim().toLocaleLowerCase();
-        const courseName = course.value;
+        const query = search!.value.trim().toLocaleLowerCase();
+        const courseName = course!.value;
         const terms = query.split(/\s+/).filter(Boolean);
-        const wantsConcepts = (!globalCategory.value) && (terms.length > 0 || Boolean(courseName));
-        const nextSignature = query + '\n' + courseName + '\n' + globalCategory.value;
+        const wantsConcepts = (!globalCategory!.value) && (terms.length > 0 || Boolean(courseName));
+        const nextSignature = query + '\n' + courseName + '\n' + globalCategory!.value;
         if (signature !== nextSignature) {
             signature = nextSignature;
             limit = 40;
         }
         if (!wantsConcepts) {
-            results.replaceChildren();
-            more.hidden = true;
-            count.textContent = 'Type a keyword or select a language to explore programming concepts.';
+            results!.replaceChildren();
+            more!.hidden = true;
+            count!.textContent = 'Type a keyword or select a language to explore programming concepts.';
             return;
         }
         if (failed) {
-            count.textContent = 'Concept search is currently unavailable. Guided lessons and other search results remain accessible.';
+            count!.textContent = 'Concept search is currently unavailable. Guided lessons and other search results remain accessible.';
             return;
         }
         if (!entries) {
@@ -97,15 +97,15 @@
             li.append(tag, heading);
             fragment.append(li);
         }
-        results.replaceChildren(fragment);
-        count.textContent = matching.length + ' concept results' +
+        results!.replaceChildren(fragment);
+        count!.textContent = matching.length + ' concept results' +
             (matching.length > limit ? ' · Showing first ' + visible.length : '');
-        more.hidden = matching.length <= limit;
+        more!.hidden = matching.length <= limit;
     }
     search.addEventListener('input', render);
     globalCategory.addEventListener('change', render);
     course.addEventListener('change', render);
-    form.addEventListener('reset', () => queueMicrotask(() => { course.value = ''; render(); }));
+    form.addEventListener('reset', () => queueMicrotask(() => { course!.value = ''; render(); }));
     more.addEventListener('click', () => {
         limit += 40;
         render();
