@@ -30,3 +30,8 @@ test('study pages have local routes, landmarks and valid runtime syntax', () => 
   }
   for (const f of ['site/discovery.js','site/reader.js','site/theme-init.js']) assert.doesNotThrow(()=>new vm.Script(read(f)));
 });
+
+test('study pages and reader assets remain available in offline caches', () => {
+  for (const f of ['src/sw.ts','sw.js']) for (const asset of ['site/study.css','site/reader.js','site/theme-init.js','site/discovery.js','languages.html','learning-paths.html','search.html']) assert.ok(read(f).includes(asset),f+': '+asset);
+  for (const f of ['src/curriculum/offline-library.ts','curriculum/offline-library.js']) for (const asset of ['site/study.css','site/reader.js','site/theme-init.js']) assert.ok(read(f).includes(asset),f+': '+asset);
+});
