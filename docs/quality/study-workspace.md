@@ -19,3 +19,5 @@ Guided Go, SQL and C# examples now have dependency-free lexical highlighting, wi
 
 ## Source-backed concept index
 The build script extracts unique concept IDs and titles from existing legacy course sources without executing any script. Found 758 total source rows, 703 uniquely addressable concepts. Existing duplicate IDs prevent reliable deep links to 43 CSS and 12 React rows; these records are deliberately omitted from the global index until separately resolved. Run `npm run validate:search` to ensure checked-in index freshness. The index contains no private data and is precached within the static site's scoped service worker.
+
+The global search page now fetches the concept index only when a learner searches or filters by language. It validates local records, displays results with textContent, ranks title matches, renders 40 at a time, and offers a working Show more control. Existing 72 curated entries remain server-rendered and accessible without JavaScript. The concept results depend on JavaScript and the static index; an explicit error state is shown if that asset fails. No remote search service is required.

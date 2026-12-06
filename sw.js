@@ -29,6 +29,7 @@ const CORE_ASSETS = [
     './learning-paths.html',
     './search.html',
     './site/concept-index.json',
+    './site/concept-search.js',
     './curriculum/learning.css',
     './curriculum/learning.js',
     './curriculum/progress.js',
