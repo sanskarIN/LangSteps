@@ -1,0 +1,4223 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "course": "HTML",
+      "id": "tag-a",
+      "title": "The <a> (Anchor) Tag",
+      "href": "HTML/index.html#tag-a"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-img",
+      "title": "The <img> (Image) Tag",
+      "href": "HTML/index.html#tag-img"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-table",
+      "title": "The <table> Tag",
+      "href": "HTML/index.html#tag-table"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-div",
+      "title": "The <div> & <span> Tags",
+      "href": "HTML/index.html#tag-div"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-semantic",
+      "title": "Semantic HTML5 Tags",
+      "href": "HTML/index.html#tag-semantic"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-list",
+      "title": "List Tags — ul, ol, dl",
+      "href": "HTML/index.html#tag-list"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-media",
+      "title": "The <video> & <audio> Tags",
+      "href": "HTML/index.html#tag-media"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-canvas",
+      "title": "The <canvas> Tag",
+      "href": "HTML/index.html#tag-canvas"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-details",
+      "title": "The <details> & <summary> Tags",
+      "href": "HTML/index.html#tag-details"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-iframe",
+      "title": "The <iframe> Tag",
+      "href": "HTML/index.html#tag-iframe"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-meta",
+      "title": "The <meta> & Head Tags",
+      "href": "HTML/index.html#tag-meta"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-pre-code",
+      "title": "The <pre> & <code> Tags",
+      "href": "HTML/index.html#tag-pre-code"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-dialog",
+      "title": "The <dialog> Tag",
+      "href": "HTML/index.html#tag-dialog"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-picture",
+      "title": "The <picture> & <source> Tags",
+      "href": "HTML/index.html#tag-picture"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-progress-meter",
+      "title": "The <progress> & <meter> Tags",
+      "href": "HTML/index.html#tag-progress-meter"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-template",
+      "title": "The <template> Tag",
+      "href": "HTML/index.html#tag-template"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-map-area",
+      "title": "The <map> & <area> Tags",
+      "href": "HTML/index.html#tag-map-area"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-datalist",
+      "title": "The <datalist> Tag",
+      "href": "HTML/index.html#tag-datalist"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-output",
+      "title": "The <output> Tag",
+      "href": "HTML/index.html#tag-output"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-fieldset",
+      "title": "The <fieldset> & <legend> Tags",
+      "href": "HTML/index.html#tag-fieldset"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-blockquote",
+      "title": "Quotation Tags — blockquote, q, cite",
+      "href": "HTML/index.html#tag-blockquote"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-object-embed",
+      "title": "The <object> & <embed> Tags",
+      "href": "HTML/index.html#tag-object-embed"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-select",
+      "title": "The <select> & <optgroup> Tags",
+      "href": "HTML/index.html#tag-select"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-ins-del",
+      "title": "The <ins> & <del> Tags",
+      "href": "HTML/index.html#tag-ins-del"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-ruby",
+      "title": "The <ruby>, <rt> & <rp> Tags",
+      "href": "HTML/index.html#tag-ruby"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-data-time",
+      "title": "The <data> & <time> Tags",
+      "href": "HTML/index.html#tag-data-time"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-wbr-br",
+      "title": "The <br> & <wbr> Tags",
+      "href": "HTML/index.html#tag-wbr-br"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-abbr-dfn",
+      "title": "The <abbr> & <dfn> Tags",
+      "href": "HTML/index.html#tag-abbr-dfn"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-bdo-bdi",
+      "title": "The <bdo> & <bdi> Tags",
+      "href": "HTML/index.html#tag-bdo-bdi"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-colgroup",
+      "title": "The <colgroup> & <col> Tags",
+      "href": "HTML/index.html#tag-colgroup"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-noscript",
+      "title": "The <noscript> Tag",
+      "href": "HTML/index.html#tag-noscript"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-textarea",
+      "title": "The <textarea> Tag",
+      "href": "HTML/index.html#tag-textarea"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-figure",
+      "title": "The <figure> & <figcaption> Tags",
+      "href": "HTML/index.html#tag-figure"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-button",
+      "title": "The <button> Tag",
+      "href": "HTML/index.html#tag-button"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-label",
+      "title": "The <label> Tag",
+      "href": "HTML/index.html#tag-label"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-track",
+      "title": "The <track> Tag",
+      "href": "HTML/index.html#tag-track"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-search",
+      "title": "The <search> Tag",
+      "href": "HTML/index.html#tag-search"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-svg",
+      "title": "The <svg> Tag",
+      "href": "HTML/index.html#tag-svg"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-details-deep",
+      "title": "The <details> & <summary> Tags",
+      "href": "HTML/index.html#tag-details-deep"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-form",
+      "title": "The <form> Tag",
+      "href": "HTML/index.html#tag-form"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-text-semantics",
+      "title": "Text Semantics: sup, sub, small, mark",
+      "href": "HTML/index.html#tag-text-semantics"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-document-semantics",
+      "title": "Document Structure: header, main, footer & more",
+      "href": "HTML/index.html#tag-document-semantics"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-template-2",
+      "title": "The <template> Tag",
+      "href": "HTML/index.html#tag-template-2"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-dialog-2",
+      "title": "The <dialog> Tag",
+      "href": "HTML/index.html#tag-dialog-2"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-progress-meter-2",
+      "title": "The <progress> & <meter> Tags",
+      "href": "HTML/index.html#tag-progress-meter-2"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-quotation",
+      "title": "Quotation & Citation Tags: blockquote, q, cite, abbr",
+      "href": "HTML/index.html#tag-quotation"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-map-area-2",
+      "title": "The <map> & <area> Tags — Image Maps",
+      "href": "HTML/index.html#tag-map-area-2"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-picture-2",
+      "title": "The <picture> Tag (Responsive Media)",
+      "href": "HTML/index.html#tag-picture-2"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-edits",
+      "title": "Document Edits: <ins> & <del>",
+      "href": "HTML/index.html#tag-edits"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-computer",
+      "title": "Computer Semantics: <kbd>, <code>, <samp>, <var>",
+      "href": "HTML/index.html#tag-computer"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-figure-2",
+      "title": "The <figure> & <figcaption> Tags",
+      "href": "HTML/index.html#tag-figure-2"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-wbr",
+      "title": "Word Breaks: <wbr> & <nobr>",
+      "href": "HTML/index.html#tag-wbr"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-quote",
+      "title": "The <blockquote>, <q> & <cite> Tags",
+      "href": "HTML/index.html#tag-quote"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-time",
+      "title": "The <time> Tag",
+      "href": "HTML/index.html#tag-time"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-ruby-2",
+      "title": "Ruby Annotations: <ruby>, <rt>, <rp>",
+      "href": "HTML/index.html#tag-ruby-2"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-bdi-bdo",
+      "title": "Bi-Directional Text: <bdi> & <bdo>",
+      "href": "HTML/index.html#tag-bdi-bdo"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-dfn",
+      "title": "The <dfn> Tag",
+      "href": "HTML/index.html#tag-dfn"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-address",
+      "title": "The <address> Tag",
+      "href": "HTML/index.html#tag-address"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-data",
+      "title": "The <data> Tag",
+      "href": "HTML/index.html#tag-data"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-template-3",
+      "title": "The <template> Tag",
+      "href": "HTML/index.html#tag-template-3"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-math",
+      "title": "The <math> (MathML) Tag",
+      "href": "HTML/index.html#tag-math"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-slot",
+      "title": "The <slot> (Web Components) Tag",
+      "href": "HTML/index.html#tag-slot"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-base",
+      "title": "The <base> Tag",
+      "href": "HTML/index.html#tag-base"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-hr",
+      "title": "The <hr> (Horizontal Rule) Tag",
+      "href": "HTML/index.html#tag-hr"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-legacy",
+      "title": "Legacy: <marquee> & <blink>",
+      "href": "HTML/index.html#tag-legacy"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-input",
+      "title": "The <input> Tag",
+      "href": "HTML/index.html#tag-input"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-link",
+      "title": "The <link> Tag",
+      "href": "HTML/index.html#tag-link"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-script",
+      "title": "The <script> Tag",
+      "href": "HTML/index.html#tag-script"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-style",
+      "title": "The <style> Tag",
+      "href": "HTML/index.html#tag-style"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-hgroup",
+      "title": "The <hgroup> Tag",
+      "href": "HTML/index.html#tag-hgroup"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-headings",
+      "title": "Heading Tags: <h1> through <h6>",
+      "href": "HTML/index.html#tag-headings"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-emphasis",
+      "title": "Semantic Text: <em>, <strong>, <i>, <b>",
+      "href": "HTML/index.html#tag-emphasis"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-menu",
+      "title": "The <menu> Tag",
+      "href": "HTML/index.html#tag-menu"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-table-sections",
+      "title": "Table Sections: <thead>, <tbody>, <tfoot>, <caption>",
+      "href": "HTML/index.html#tag-table-sections"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-paragraph",
+      "title": "The <p> (Paragraph) Tag",
+      "href": "HTML/index.html#tag-paragraph"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-nav",
+      "title": "The <nav> Tag",
+      "href": "HTML/index.html#tag-nav"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-article-section",
+      "title": "<article> vs <section> — When to Use Which",
+      "href": "HTML/index.html#tag-article-section"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-aside",
+      "title": "The <aside> Tag",
+      "href": "HTML/index.html#tag-aside"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-s-u",
+      "title": "The <s> & <u> Tags — Strikethrough & Underline",
+      "href": "HTML/index.html#tag-s-u"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-main",
+      "title": "The <main> Tag",
+      "href": "HTML/index.html#tag-main"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-html",
+      "title": "The <html> (Root) Tag",
+      "href": "HTML/index.html#tag-html"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-title",
+      "title": "The <title> Tag",
+      "href": "HTML/index.html#tag-title"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-body",
+      "title": "The <body> Tag",
+      "href": "HTML/index.html#tag-body"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-fencedframe",
+      "title": "The <fencedframe> Tag",
+      "href": "HTML/index.html#tag-fencedframe"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-portal",
+      "title": "The <portal> Tag",
+      "href": "HTML/index.html#tag-portal"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-entity-basics",
+      "title": "Entities: Escaping Syntax",
+      "href": "HTML/index.html#tag-entity-basics"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-entity-spacing",
+      "title": "Entities: Whitespace",
+      "href": "HTML/index.html#tag-entity-spacing"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-entity-symbols",
+      "title": "Entities: Copyright & Symbols",
+      "href": "HTML/index.html#tag-entity-symbols"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-entity-math",
+      "title": "Entities: Math & Currency",
+      "href": "HTML/index.html#tag-entity-math"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-entity-hex",
+      "title": "Entities: Hexadecimal Emojis",
+      "href": "HTML/index.html#tag-entity-hex"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-doctype",
+      "title": "<!DOCTYPE html> (The Declaration)",
+      "href": "HTML/index.html#tag-doctype"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-popover",
+      "title": "The popover API (Modern HTML)",
+      "href": "HTML/index.html#tag-popover"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-param",
+      "title": "The <param> Tag",
+      "href": "HTML/index.html#tag-param"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-applet",
+      "title": "The <applet> Tag (Java)",
+      "href": "HTML/index.html#tag-applet"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-frameset",
+      "title": "The <frameset> & <frame> Tags",
+      "href": "HTML/index.html#tag-frameset"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-bgsound",
+      "title": "The <bgsound> Tag (Legacy Audio)",
+      "href": "HTML/index.html#tag-bgsound"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-keygen",
+      "title": "The <keygen> Tag",
+      "href": "HTML/index.html#tag-keygen"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-isindex",
+      "title": "The <isindex> Tag",
+      "href": "HTML/index.html#tag-isindex"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-tt",
+      "title": "The <tt> Tag (Teletype)",
+      "href": "HTML/index.html#tag-tt"
+    },
+    {
+      "course": "HTML",
+      "id": "tag-contenteditable",
+      "title": "The contenteditable Attribute",
+      "href": "HTML/index.html#tag-contenteditable"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-color",
+      "title": "color",
+      "href": "CSS/index.html#prop-color"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-background",
+      "title": "background",
+      "href": "CSS/index.html#prop-background"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-margin",
+      "title": "margin",
+      "href": "CSS/index.html#prop-margin"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-padding",
+      "title": "padding",
+      "href": "CSS/index.html#prop-padding"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-border",
+      "title": "border",
+      "href": "CSS/index.html#prop-border"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-border-radius",
+      "title": "border-radius",
+      "href": "CSS/index.html#prop-border-radius"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-display",
+      "title": "display",
+      "href": "CSS/index.html#prop-display"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-flex",
+      "title": "flex (Flexbox)",
+      "href": "CSS/index.html#prop-flex"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid",
+      "title": "grid",
+      "href": "CSS/index.html#prop-grid"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-position",
+      "title": "position",
+      "href": "CSS/index.html#prop-position"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-z-index",
+      "title": "z-index",
+      "href": "CSS/index.html#prop-z-index"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-opacity",
+      "title": "opacity",
+      "href": "CSS/index.html#prop-opacity"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-box-shadow",
+      "title": "box-shadow",
+      "href": "CSS/index.html#prop-box-shadow"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-align",
+      "title": "text-align",
+      "href": "CSS/index.html#prop-text-align"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-cursor",
+      "title": "cursor",
+      "href": "CSS/index.html#prop-cursor"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-transition",
+      "title": "transition",
+      "href": "CSS/index.html#prop-transition"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-animation",
+      "title": "animation",
+      "href": "CSS/index.html#prop-animation"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-transform",
+      "title": "transform",
+      "href": "CSS/index.html#prop-transform"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-filter",
+      "title": "filter",
+      "href": "CSS/index.html#prop-filter"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-float",
+      "title": "float",
+      "href": "CSS/index.html#prop-float"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-overflow",
+      "title": "overflow",
+      "href": "CSS/index.html#prop-overflow"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-visibility",
+      "title": "visibility",
+      "href": "CSS/index.html#prop-visibility"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-box-sizing",
+      "title": "box-sizing",
+      "href": "CSS/index.html#prop-box-sizing"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-justify-content",
+      "title": "justify-content",
+      "href": "CSS/index.html#prop-justify-content"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-align-items",
+      "title": "align-items",
+      "href": "CSS/index.html#prop-align-items"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-gap",
+      "title": "gap",
+      "href": "CSS/index.html#prop-gap"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-line-height",
+      "title": "line-height",
+      "href": "CSS/index.html#prop-line-height"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-font-family",
+      "title": "font-family",
+      "href": "CSS/index.html#prop-font-family"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-transform",
+      "title": "text-transform",
+      "href": "CSS/index.html#prop-text-transform"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-decoration",
+      "title": "text-decoration",
+      "href": "CSS/index.html#prop-text-decoration"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-letter-spacing",
+      "title": "letter-spacing",
+      "href": "CSS/index.html#prop-letter-spacing"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-word-break",
+      "title": "word-break",
+      "href": "CSS/index.html#prop-word-break"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-white-space",
+      "title": "white-space",
+      "href": "CSS/index.html#prop-white-space"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-max-width",
+      "title": "max-width",
+      "href": "CSS/index.html#prop-max-width"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-object-fit",
+      "title": "object-fit",
+      "href": "CSS/index.html#prop-object-fit"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-list-style",
+      "title": "list-style",
+      "href": "CSS/index.html#prop-list-style"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-pointer-events",
+      "title": "pointer-events",
+      "href": "CSS/index.html#prop-pointer-events"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-backdrop-filter",
+      "title": "backdrop-filter",
+      "href": "CSS/index.html#prop-backdrop-filter"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-template-columns",
+      "title": "grid-template-columns",
+      "href": "CSS/index.html#prop-grid-template-columns"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-template-rows",
+      "title": "grid-template-rows",
+      "href": "CSS/index.html#prop-grid-template-rows"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-column",
+      "title": "grid-column",
+      "href": "CSS/index.html#prop-grid-column"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-row",
+      "title": "grid-row",
+      "href": "CSS/index.html#prop-grid-row"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-shadow",
+      "title": "text-shadow",
+      "href": "CSS/index.html#prop-text-shadow"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-mix-blend-mode",
+      "title": "mix-blend-mode",
+      "href": "CSS/index.html#prop-mix-blend-mode"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-clip-path",
+      "title": "clip-path",
+      "href": "CSS/index.html#prop-clip-path"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-outline",
+      "title": "outline",
+      "href": "CSS/index.html#prop-outline"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-resize",
+      "title": "resize",
+      "href": "CSS/index.html#prop-resize"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-content",
+      "title": "content",
+      "href": "CSS/index.html#prop-content"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-user-select",
+      "title": "user-select",
+      "href": "CSS/index.html#prop-user-select"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-appearance",
+      "title": "appearance",
+      "href": "CSS/index.html#prop-appearance"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-list-style-type",
+      "title": "list-style-type",
+      "href": "CSS/index.html#prop-list-style-type"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-word-spacing",
+      "title": "word-spacing",
+      "href": "CSS/index.html#prop-word-spacing"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-align-last",
+      "title": "text-align-last",
+      "href": "CSS/index.html#prop-text-align-last"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-background-attachment",
+      "title": "background-attachment",
+      "href": "CSS/index.html#prop-background-attachment"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-background-blend-mode",
+      "title": "background-blend-mode",
+      "href": "CSS/index.html#prop-background-blend-mode"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-background-clip",
+      "title": "background-clip",
+      "href": "CSS/index.html#prop-background-clip"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-mask-image",
+      "title": "mask-image",
+      "href": "CSS/index.html#prop-mask-image"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-shape-outside",
+      "title": "shape-outside",
+      "href": "CSS/index.html#prop-shape-outside"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-aspect-ratio",
+      "title": "aspect-ratio",
+      "href": "CSS/index.html#prop-aspect-ratio"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-column-count",
+      "title": "column-count",
+      "href": "CSS/index.html#prop-column-count"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-column-gap",
+      "title": "column-gap",
+      "href": "CSS/index.html#prop-column-gap"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-writing-mode",
+      "title": "writing-mode",
+      "href": "CSS/index.html#prop-writing-mode"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-orientation",
+      "title": "text-orientation",
+      "href": "CSS/index.html#prop-text-orientation"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-scroll-behavior",
+      "title": "scroll-behavior",
+      "href": "CSS/index.html#prop-scroll-behavior"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-scroll-snap-type",
+      "title": "scroll-snap-type",
+      "href": "CSS/index.html#prop-scroll-snap-type"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-underline-offset",
+      "title": "text-underline-offset",
+      "href": "CSS/index.html#prop-text-underline-offset"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-caret-color",
+      "title": "caret-color",
+      "href": "CSS/index.html#prop-caret-color"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-accent-color",
+      "title": "accent-color",
+      "href": "CSS/index.html#prop-accent-color"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-all",
+      "title": "all",
+      "href": "CSS/index.html#prop-all"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-will-change",
+      "title": "will-change",
+      "href": "CSS/index.html#prop-will-change"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-perspective",
+      "title": "perspective",
+      "href": "CSS/index.html#prop-perspective"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-perspective-origin",
+      "title": "perspective-origin",
+      "href": "CSS/index.html#prop-perspective-origin"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-transform-origin",
+      "title": "transform-origin",
+      "href": "CSS/index.html#prop-transform-origin"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-transform-style",
+      "title": "transform-style",
+      "href": "CSS/index.html#prop-transform-style"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-backface-visibility",
+      "title": "backface-visibility",
+      "href": "CSS/index.html#prop-backface-visibility"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-place-items",
+      "title": "place-items",
+      "href": "CSS/index.html#prop-place-items"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-place-content",
+      "title": "place-content",
+      "href": "CSS/index.html#prop-place-content"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-zoom",
+      "title": "zoom",
+      "href": "CSS/index.html#prop-zoom"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-contain",
+      "title": "contain",
+      "href": "CSS/index.html#prop-contain"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-content-visibility",
+      "title": "content-visibility",
+      "href": "CSS/index.html#prop-content-visibility"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-hyphens",
+      "title": "hyphens",
+      "href": "CSS/index.html#prop-hyphens"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-tab-size",
+      "title": "tab-size",
+      "href": "CSS/index.html#prop-tab-size"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-indent",
+      "title": "text-indent",
+      "href": "CSS/index.html#prop-text-indent"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-column-rule",
+      "title": "column-rule",
+      "href": "CSS/index.html#prop-column-rule"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-break-inside",
+      "title": "break-inside",
+      "href": "CSS/index.html#prop-break-inside"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-empty-cells",
+      "title": "empty-cells",
+      "href": "CSS/index.html#prop-empty-cells"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-caption-side",
+      "title": "caption-side",
+      "href": "CSS/index.html#prop-caption-side"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-table-layout",
+      "title": "table-layout",
+      "href": "CSS/index.html#prop-table-layout"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-image-rendering",
+      "title": "image-rendering",
+      "href": "CSS/index.html#prop-image-rendering"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-isolation",
+      "title": "isolation",
+      "href": "CSS/index.html#prop-isolation"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-object-position",
+      "title": "object-position",
+      "href": "CSS/index.html#prop-object-position"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-font-size",
+      "title": "font-size",
+      "href": "CSS/index.html#prop-font-size"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-font-weight",
+      "title": "font-weight",
+      "href": "CSS/index.html#prop-font-weight"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-vertical-align",
+      "title": "vertical-align",
+      "href": "CSS/index.html#prop-vertical-align"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-word-wrap",
+      "title": "word-wrap",
+      "href": "CSS/index.html#prop-word-wrap"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-clear",
+      "title": "clear",
+      "href": "CSS/index.html#prop-clear"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-border-collapse",
+      "title": "border-collapse",
+      "href": "CSS/index.html#prop-border-collapse"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-min-height",
+      "title": "min-height",
+      "href": "CSS/index.html#prop-min-height"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-scroll-padding",
+      "title": "scroll-padding",
+      "href": "CSS/index.html#prop-scroll-padding"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-flex-direction",
+      "title": "flex-direction",
+      "href": "CSS/index.html#prop-flex-direction"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-flex-wrap",
+      "title": "flex-wrap",
+      "href": "CSS/index.html#prop-flex-wrap"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-flex-flow",
+      "title": "flex-flow",
+      "href": "CSS/index.html#prop-flex-flow"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-flex-grow",
+      "title": "flex-grow",
+      "href": "CSS/index.html#prop-flex-grow"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-flex-shrink",
+      "title": "flex-shrink",
+      "href": "CSS/index.html#prop-flex-shrink"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-flex-basis",
+      "title": "flex-basis",
+      "href": "CSS/index.html#prop-flex-basis"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-align-content",
+      "title": "align-content",
+      "href": "CSS/index.html#prop-align-content"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-order",
+      "title": "order",
+      "href": "CSS/index.html#prop-order"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-background-size",
+      "title": "background-size",
+      "href": "CSS/index.html#prop-background-size"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-counter-reset",
+      "title": "counter-reset",
+      "href": "CSS/index.html#prop-counter-reset"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-counter-increment",
+      "title": "counter-increment",
+      "href": "CSS/index.html#prop-counter-increment"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-overflow",
+      "title": "text-overflow",
+      "href": "CSS/index.html#prop-text-overflow"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-outline-offset",
+      "title": "outline-offset",
+      "href": "CSS/index.html#prop-outline-offset"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-border-spacing",
+      "title": "border-spacing",
+      "href": "CSS/index.html#prop-border-spacing"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-list-style-position",
+      "title": "list-style-position",
+      "href": "CSS/index.html#prop-list-style-position"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-justify",
+      "title": "text-justify",
+      "href": "CSS/index.html#prop-text-justify"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-scroll-margin",
+      "title": "scroll-margin",
+      "href": "CSS/index.html#prop-scroll-margin"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-padding-inline",
+      "title": "padding-inline",
+      "href": "CSS/index.html#prop-padding-inline"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-inset",
+      "title": "inset",
+      "href": "CSS/index.html#prop-inset"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-padding-block",
+      "title": "padding-block",
+      "href": "CSS/index.html#prop-padding-block"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-margin-block",
+      "title": "margin-block",
+      "href": "CSS/index.html#prop-margin-block"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-margin-inline",
+      "title": "margin-inline",
+      "href": "CSS/index.html#prop-margin-inline"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-outline-style",
+      "title": "outline-style",
+      "href": "CSS/index.html#prop-outline-style"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-outline-width",
+      "title": "outline-width",
+      "href": "CSS/index.html#prop-outline-width"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-outline-color",
+      "title": "outline-color",
+      "href": "CSS/index.html#prop-outline-color"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-list-style-image",
+      "title": "list-style-image",
+      "href": "CSS/index.html#prop-list-style-image"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-underline-position",
+      "title": "text-underline-position",
+      "href": "CSS/index.html#prop-text-underline-position"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-emphasis",
+      "title": "text-emphasis",
+      "href": "CSS/index.html#prop-text-emphasis"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-direction",
+      "title": "direction",
+      "href": "CSS/index.html#prop-direction"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-unicode-bidi",
+      "title": "unicode-bidi",
+      "href": "CSS/index.html#prop-unicode-bidi"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-line-break",
+      "title": "line-break",
+      "href": "CSS/index.html#prop-line-break"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-quotes",
+      "title": "quotes",
+      "href": "CSS/index.html#prop-quotes"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-color-scheme",
+      "title": "color-scheme",
+      "href": "CSS/index.html#prop-color-scheme"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-overscroll-behavior",
+      "title": "overscroll-behavior",
+      "href": "CSS/index.html#prop-overscroll-behavior"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-touch-action",
+      "title": "touch-action",
+      "href": "CSS/index.html#prop-touch-action"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-contain-intrinsic-size",
+      "title": "contain-intrinsic-size",
+      "href": "CSS/index.html#prop-contain-intrinsic-size"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-font-variant",
+      "title": "font-variant",
+      "href": "CSS/index.html#prop-font-variant"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-font-variant-numeric",
+      "title": "font-variant-numeric",
+      "href": "CSS/index.html#prop-font-variant-numeric"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-font-kerning",
+      "title": "font-kerning",
+      "href": "CSS/index.html#prop-font-kerning"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-decoration-color",
+      "title": "text-decoration-color",
+      "href": "CSS/index.html#prop-text-decoration-color"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-decoration-style",
+      "title": "text-decoration-style",
+      "href": "CSS/index.html#prop-text-decoration-style"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-text-decoration-thickness",
+      "title": "text-decoration-thickness",
+      "href": "CSS/index.html#prop-text-decoration-thickness"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-box-decoration-break",
+      "title": "box-decoration-break",
+      "href": "CSS/index.html#prop-box-decoration-break"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-page-break-before",
+      "title": "page-break-before",
+      "href": "CSS/index.html#prop-page-break-before"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-page-break-after",
+      "title": "page-break-after",
+      "href": "CSS/index.html#prop-page-break-after"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-page-break-inside",
+      "title": "page-break-inside",
+      "href": "CSS/index.html#prop-page-break-inside"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-orphans",
+      "title": "orphans",
+      "href": "CSS/index.html#prop-orphans"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-widows",
+      "title": "widows",
+      "href": "CSS/index.html#prop-widows"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-template-areas",
+      "title": "grid-template-areas",
+      "href": "CSS/index.html#prop-grid-template-areas"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-auto-columns",
+      "title": "grid-auto-columns",
+      "href": "CSS/index.html#prop-grid-auto-columns"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-auto-rows",
+      "title": "grid-auto-rows",
+      "href": "CSS/index.html#prop-grid-auto-rows"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-grid-auto-flow",
+      "title": "grid-auto-flow",
+      "href": "CSS/index.html#prop-grid-auto-flow"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-justify-items",
+      "title": "justify-items",
+      "href": "CSS/index.html#prop-justify-items"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-justify-self",
+      "title": "justify-self",
+      "href": "CSS/index.html#prop-justify-self"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-align-self",
+      "title": "align-self",
+      "href": "CSS/index.html#prop-align-self"
+    },
+    {
+      "course": "CSS",
+      "id": "prop-row-gap",
+      "title": "row-gap",
+      "href": "CSS/index.html#prop-row-gap"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-variables",
+      "title": "Variables (var, let, const), TDZ & Scope",
+      "href": "JavaScript/index.html#js-variables"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-datatypes",
+      "title": "Data Types, Primitives & Type Coercion",
+      "href": "JavaScript/index.html#js-datatypes"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-operators",
+      "title": "Operators, Nullish Coalescing (??) & Optional Chaining (?.)",
+      "href": "JavaScript/index.html#js-operators"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-functions",
+      "title": "Functions, Default Parameters & Arrow Functions",
+      "href": "JavaScript/index.html#js-functions"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-this",
+      "title": "The 'this' Keyword, Call, Apply & Bind Mechanics",
+      "href": "JavaScript/index.html#js-this"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-closures",
+      "title": "Closures, Encapsulation & Lexical Scopes",
+      "href": "JavaScript/index.html#js-closures"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-arrays",
+      "title": "Modern Array Methods (map, filter, reduce, flat)",
+      "href": "JavaScript/index.html#js-arrays"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-objects",
+      "title": "Objects, Destructuring, Spread & Prototypes",
+      "href": "JavaScript/index.html#js-objects"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-classes",
+      "title": "ES6 Classes, Inheritance & Private Fields (#)",
+      "href": "JavaScript/index.html#js-classes"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-dom",
+      "title": "DOM Selection, Traversal & Dynamic Elements",
+      "href": "JavaScript/index.html#js-dom"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-events",
+      "title": "Event Propagation: Bubbling, Capturing & Delegation",
+      "href": "JavaScript/index.html#js-events"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-promises",
+      "title": "Promises, Lifecycle & Promise.allSettled()",
+      "href": "JavaScript/index.html#js-promises"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-async-await",
+      "title": "Async / Await & Asynchronous Control Flow",
+      "href": "JavaScript/index.html#js-async-await"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-eventloop",
+      "title": "The Event Loop, Microtasks & Macrotasks",
+      "href": "JavaScript/index.html#js-eventloop"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-fetch",
+      "title": "Fetch API, Request / Response & Network Errors",
+      "href": "JavaScript/index.html#js-fetch"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-storage",
+      "title": "Client Storage: LocalStorage, SessionStorage & Cookies",
+      "href": "JavaScript/index.html#js-storage"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-modules",
+      "title": "ES Modules (ESM) & Dynamic Imports",
+      "href": "JavaScript/index.html#js-modules"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-error-handling",
+      "title": "Error Handling, Custom Errors & Error Cause",
+      "href": "JavaScript/index.html#js-error-handling"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-generators",
+      "title": "Generators & Iteration Protocols",
+      "href": "JavaScript/index.html#js-generators"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-proxy",
+      "title": "Proxy API, Metaprogramming & Reflect Traps",
+      "href": "JavaScript/index.html#js-proxy"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-iterators",
+      "title": "Iterators",
+      "href": "JavaScript/index.html#js-iterators"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-reflect",
+      "title": "Reflect API",
+      "href": "JavaScript/index.html#js-reflect"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-intl",
+      "title": "Intl API",
+      "href": "JavaScript/index.html#js-intl"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-canvas",
+      "title": "Canvas API",
+      "href": "JavaScript/index.html#js-canvas"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-geolocation",
+      "title": "Geolocation API",
+      "href": "JavaScript/index.html#js-geolocation"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-webrtc",
+      "title": "WebRTC",
+      "href": "JavaScript/index.html#js-webrtc"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-websockets",
+      "title": "WebSockets",
+      "href": "JavaScript/index.html#js-websockets"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-serviceworkers",
+      "title": "Service Workers",
+      "href": "JavaScript/index.html#js-serviceworkers"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-indexeddb",
+      "title": "IndexedDB",
+      "href": "JavaScript/index.html#js-indexeddb"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-mutationobserver",
+      "title": "MutationObserver",
+      "href": "JavaScript/index.html#js-mutationobserver"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-intersectionobserver",
+      "title": "IntersectionObserver",
+      "href": "JavaScript/index.html#js-intersectionobserver"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-resizeobserver",
+      "title": "ResizeObserver",
+      "href": "JavaScript/index.html#js-resizeobserver"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-performance",
+      "title": "Performance API",
+      "href": "JavaScript/index.html#js-performance"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-webcrypto",
+      "title": "Web Crypto API",
+      "href": "JavaScript/index.html#js-webcrypto"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-webgl",
+      "title": "WebGL",
+      "href": "JavaScript/index.html#js-webgl"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-fileapi",
+      "title": "File API",
+      "href": "JavaScript/index.html#js-fileapi"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-dragdrop",
+      "title": "Drag & Drop",
+      "href": "JavaScript/index.html#js-dragdrop"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-history",
+      "title": "History API",
+      "href": "JavaScript/index.html#js-history"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-singleton",
+      "title": "Singleton Pattern",
+      "href": "JavaScript/index.html#js-singleton"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-factory",
+      "title": "Factory Pattern",
+      "href": "JavaScript/index.html#js-factory"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-observer",
+      "title": "Observer Pattern",
+      "href": "JavaScript/index.html#js-observer"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-decorator",
+      "title": "Decorator Pattern",
+      "href": "JavaScript/index.html#js-decorator"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-facade",
+      "title": "Facade Pattern",
+      "href": "JavaScript/index.html#js-facade"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-modulepattern",
+      "title": "Module Pattern",
+      "href": "JavaScript/index.html#js-modulepattern"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-currying",
+      "title": "Currying",
+      "href": "JavaScript/index.html#js-currying"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-composition",
+      "title": "Composition",
+      "href": "JavaScript/index.html#js-composition"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-memoization",
+      "title": "Memoization",
+      "href": "JavaScript/index.html#js-memoization"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-tailcall",
+      "title": "Tail Call Optimization",
+      "href": "JavaScript/index.html#js-tailcall"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-webassembly",
+      "title": "WebAssembly",
+      "href": "JavaScript/index.html#js-webassembly"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-sharedarraybuffer",
+      "title": "SharedArrayBuffer",
+      "href": "JavaScript/index.html#js-sharedarraybuffer"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-atomics",
+      "title": "Atomics",
+      "href": "JavaScript/index.html#js-atomics"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-padstart",
+      "title": "String.prototype.padStart()",
+      "href": "JavaScript/index.html#js-padstart"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-padend",
+      "title": "String.prototype.padEnd()",
+      "href": "JavaScript/index.html#js-padend"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-startswith",
+      "title": "String.prototype.startsWith()",
+      "href": "JavaScript/index.html#js-startswith"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-endswith",
+      "title": "String.prototype.endsWith()",
+      "href": "JavaScript/index.html#js-endswith"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-includes-string",
+      "title": "String.prototype.includes()",
+      "href": "JavaScript/index.html#js-includes-string"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-matchall",
+      "title": "String.prototype.matchAll()",
+      "href": "JavaScript/index.html#js-matchall"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-replaceall",
+      "title": "String.prototype.replaceAll()",
+      "href": "JavaScript/index.html#js-replaceall"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-flat",
+      "title": "Array.prototype.flat()",
+      "href": "JavaScript/index.html#js-flat"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-flatmap",
+      "title": "Array.prototype.flatMap()",
+      "href": "JavaScript/index.html#js-flatmap"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-copywithin",
+      "title": "Array.prototype.copyWithin()",
+      "href": "JavaScript/index.html#js-copywithin"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-fill",
+      "title": "Array.prototype.fill()",
+      "href": "JavaScript/index.html#js-fill"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-findlast",
+      "title": "Array.prototype.findLast()",
+      "href": "JavaScript/index.html#js-findlast"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-findlastindex",
+      "title": "Array.prototype.findLastIndex()",
+      "href": "JavaScript/index.html#js-findlastindex"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-reduceright",
+      "title": "Array.prototype.reduceRight()",
+      "href": "JavaScript/index.html#js-reduceright"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-array-from",
+      "title": "Array.from()",
+      "href": "JavaScript/index.html#js-array-from"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-array-isarray",
+      "title": "Array.isArray()",
+      "href": "JavaScript/index.html#js-array-isarray"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-array-entries",
+      "title": "Array.prototype.entries()",
+      "href": "JavaScript/index.html#js-array-entries"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-math-sign",
+      "title": "Math.sign()",
+      "href": "JavaScript/index.html#js-math-sign"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-math-trunc",
+      "title": "Math.trunc()",
+      "href": "JavaScript/index.html#js-math-trunc"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-math-cbrt",
+      "title": "Math.cbrt()",
+      "href": "JavaScript/index.html#js-math-cbrt"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-math-hypot",
+      "title": "Math.hypot()",
+      "href": "JavaScript/index.html#js-math-hypot"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-math-imul",
+      "title": "Math.imul()",
+      "href": "JavaScript/index.html#js-math-imul"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-number-isfinite",
+      "title": "Number.isFinite()",
+      "href": "JavaScript/index.html#js-number-isfinite"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-number-isinteger",
+      "title": "Number.isInteger()",
+      "href": "JavaScript/index.html#js-number-isinteger"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-number-isnan",
+      "title": "Number.isNaN()",
+      "href": "JavaScript/index.html#js-number-isnan"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-number-issafeinteger",
+      "title": "Number.isSafeInteger()",
+      "href": "JavaScript/index.html#js-number-issafeinteger"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-max-safe-integer",
+      "title": "Number.MAX_SAFE_INTEGER",
+      "href": "JavaScript/index.html#js-max-safe-integer"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-epsilon",
+      "title": "Number.EPSILON",
+      "href": "JavaScript/index.html#js-epsilon"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-assign",
+      "title": "Object.assign()",
+      "href": "JavaScript/index.html#js-object-assign"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-create",
+      "title": "Object.create()",
+      "href": "JavaScript/index.html#js-object-create"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-defineproperty",
+      "title": "Object.defineProperty()",
+      "href": "JavaScript/index.html#js-object-defineproperty"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-entries",
+      "title": "Object.entries()",
+      "href": "JavaScript/index.html#js-object-entries"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-freeze",
+      "title": "Object.freeze()",
+      "href": "JavaScript/index.html#js-object-freeze"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-fromentries",
+      "title": "Object.fromEntries()",
+      "href": "JavaScript/index.html#js-object-fromentries"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-is",
+      "title": "Object.is()",
+      "href": "JavaScript/index.html#js-object-is"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-seal",
+      "title": "Object.seal()",
+      "href": "JavaScript/index.html#js-object-seal"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-values",
+      "title": "Object.values()",
+      "href": "JavaScript/index.html#js-object-values"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-globalthis",
+      "title": "globalThis",
+      "href": "JavaScript/index.html#js-globalthis"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-hasown",
+      "title": "Object.hasOwn()",
+      "href": "JavaScript/index.html#js-hasown"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-at",
+      "title": "Array.prototype.at()",
+      "href": "JavaScript/index.html#js-at"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-observer-pattern",
+      "title": "Observer Pattern",
+      "href": "JavaScript/index.html#js-observer-pattern"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-console",
+      "title": "console.log()",
+      "href": "JavaScript/index.html#js-console"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-arrow-functions",
+      "title": "Arrow Functions",
+      "href": "JavaScript/index.html#js-arrow-functions"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-template-literals",
+      "title": "Template Literals",
+      "href": "JavaScript/index.html#js-template-literals"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-destructuring",
+      "title": "Destructuring",
+      "href": "JavaScript/index.html#js-destructuring"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-spread",
+      "title": "Spread Operator",
+      "href": "JavaScript/index.html#js-spread"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-map-filter",
+      "title": "map() & filter()",
+      "href": "JavaScript/index.html#js-map-filter"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-dom-selection",
+      "title": "DOM Selection",
+      "href": "JavaScript/index.html#js-dom-selection"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-set-timeout",
+      "title": "setTimeout",
+      "href": "JavaScript/index.html#js-set-timeout"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-local-storage",
+      "title": "localStorage",
+      "href": "JavaScript/index.html#js-local-storage"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-ternary",
+      "title": "Ternary Operator",
+      "href": "JavaScript/index.html#js-ternary"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-optional-chaining",
+      "title": "Optional Chaining",
+      "href": "JavaScript/index.html#js-optional-chaining"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-nullish",
+      "title": "Nullish Coalescing",
+      "href": "JavaScript/index.html#js-nullish"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-try-catch",
+      "title": "try / catch",
+      "href": "JavaScript/index.html#js-try-catch"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-set",
+      "title": "Set & Unique Arrays",
+      "href": "JavaScript/index.html#js-set"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-reduce",
+      "title": "reduce()",
+      "href": "JavaScript/index.html#js-reduce"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-find",
+      "title": "find()",
+      "href": "JavaScript/index.html#js-find"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-some-every",
+      "title": "some() & every()",
+      "href": "JavaScript/index.html#js-some-every"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-string-includes",
+      "title": "String.includes()",
+      "href": "JavaScript/index.html#js-string-includes"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-methods",
+      "title": "Object.keys/values/entries",
+      "href": "JavaScript/index.html#js-object-methods"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-math",
+      "title": "Math Methods",
+      "href": "JavaScript/index.html#js-math"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-date",
+      "title": "Date Object",
+      "href": "JavaScript/index.html#js-date"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-regex",
+      "title": "RegEx Basics",
+      "href": "JavaScript/index.html#js-regex"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-json",
+      "title": "JSON methods",
+      "href": "JavaScript/index.html#js-json"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-set-interval",
+      "title": "setInterval",
+      "href": "JavaScript/index.html#js-set-interval"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-weakmap",
+      "title": "WeakMap",
+      "href": "JavaScript/index.html#js-weakmap"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-workers",
+      "title": "Web Workers",
+      "href": "JavaScript/index.html#js-workers"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-url-search",
+      "title": "URLSearchParams",
+      "href": "JavaScript/index.html#js-url-search"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-regexp",
+      "title": "RegExp (Regular Expressions)",
+      "href": "JavaScript/index.html#js-regexp"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-strict-mode",
+      "title": "Strict Mode",
+      "href": "JavaScript/index.html#js-strict-mode"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-hoisting",
+      "title": "Hoisting",
+      "href": "JavaScript/index.html#js-hoisting"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-call-apply-bind",
+      "title": "call, apply, bind",
+      "href": "JavaScript/index.html#js-call-apply-bind"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-iife",
+      "title": "IIFE",
+      "href": "JavaScript/index.html#js-iife"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-recursion",
+      "title": "Recursion",
+      "href": "JavaScript/index.html#js-recursion"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-dom-manipulation",
+      "title": "DOM Manipulation",
+      "href": "JavaScript/index.html#js-dom-manipulation"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-event-delegation",
+      "title": "Event Delegation",
+      "href": "JavaScript/index.html#js-event-delegation"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-localstorage",
+      "title": "localStorage",
+      "href": "JavaScript/index.html#js-localstorage"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-sessionstorage",
+      "title": "sessionStorage",
+      "href": "JavaScript/index.html#js-sessionstorage"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-fetch-api",
+      "title": "Fetch API",
+      "href": "JavaScript/index.html#js-fetch-api"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-promise-all",
+      "title": "Promise.all()",
+      "href": "JavaScript/index.html#js-promise-all"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-timers",
+      "title": "Timers (setTimeout/setInterval)",
+      "href": "JavaScript/index.html#js-timers"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-prototypes",
+      "title": "Prototypes",
+      "href": "JavaScript/index.html#js-prototypes"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-getters-setters",
+      "title": "Getters & Setters",
+      "href": "JavaScript/index.html#js-getters-setters"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-nullish-coalescing",
+      "title": "Nullish Coalescing (??)",
+      "href": "JavaScript/index.html#js-nullish-coalescing"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-url-search-params",
+      "title": "URLSearchParams",
+      "href": "JavaScript/index.html#js-url-search-params"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-blob",
+      "title": "Blob Object",
+      "href": "JavaScript/index.html#js-blob"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-web-workers",
+      "title": "Web Workers",
+      "href": "JavaScript/index.html#js-web-workers"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-intersection-observer",
+      "title": "Intersection Observer",
+      "href": "JavaScript/index.html#js-intersection-observer"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-clipboard",
+      "title": "Clipboard API",
+      "href": "JavaScript/index.html#js-clipboard"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-notifications",
+      "title": "Notifications API",
+      "href": "JavaScript/index.html#js-notifications"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-array-flatmap",
+      "title": "flatMap()",
+      "href": "JavaScript/index.html#js-array-flatmap"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-array-at",
+      "title": "Array at()",
+      "href": "JavaScript/index.html#js-array-at"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-structured-clone",
+      "title": "structuredClone()",
+      "href": "JavaScript/index.html#js-structured-clone"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-object-groupby",
+      "title": "Object.groupBy()",
+      "href": "JavaScript/index.html#js-object-groupby"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-symbols",
+      "title": "Symbols",
+      "href": "JavaScript/index.html#js-symbols"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-event-loop",
+      "title": "The Event Loop",
+      "href": "JavaScript/index.html#js-event-loop"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-scope-chain",
+      "title": "Scope Chain",
+      "href": "JavaScript/index.html#js-scope-chain"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-type-coercion",
+      "title": "Type Coercion",
+      "href": "JavaScript/index.html#js-type-coercion"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-this-keyword",
+      "title": "The 'this' Keyword",
+      "href": "JavaScript/index.html#js-this-keyword"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-bigint",
+      "title": "BigInt",
+      "href": "JavaScript/index.html#js-bigint"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-canvas-api",
+      "title": "Canvas 2D API",
+      "href": "JavaScript/index.html#js-canvas-api"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-history-api",
+      "title": "History API",
+      "href": "JavaScript/index.html#js-history-api"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-page-visibility",
+      "title": "Page Visibility API",
+      "href": "JavaScript/index.html#js-page-visibility"
+    },
+    {
+      "course": "JavaScript",
+      "id": "js-web-crypto",
+      "title": "Web Crypto API",
+      "href": "JavaScript/index.html#js-web-crypto"
+    },
+    {
+      "course": "React",
+      "id": "jsx_intro",
+      "title": "Introduction to JSX",
+      "href": "React/index.html#jsx_intro"
+    },
+    {
+      "course": "React",
+      "id": "components",
+      "title": "Functional Components",
+      "href": "React/index.html#components"
+    },
+    {
+      "course": "React",
+      "id": "props",
+      "title": "React Props",
+      "href": "React/index.html#props"
+    },
+    {
+      "course": "React",
+      "id": "usestate",
+      "title": "useState Hook",
+      "href": "React/index.html#usestate"
+    },
+    {
+      "course": "React",
+      "id": "useeffect",
+      "title": "useEffect Hook",
+      "href": "React/index.html#useeffect"
+    },
+    {
+      "course": "React",
+      "id": "events",
+      "title": "Handling Events",
+      "href": "React/index.html#events"
+    },
+    {
+      "course": "React",
+      "id": "conditional",
+      "title": "Conditional Rendering",
+      "href": "React/index.html#conditional"
+    },
+    {
+      "course": "React",
+      "id": "lists",
+      "title": "Lists and Keys",
+      "href": "React/index.html#lists"
+    },
+    {
+      "course": "React",
+      "id": "forms",
+      "title": "Controlled Components",
+      "href": "React/index.html#forms"
+    },
+    {
+      "course": "React",
+      "id": "lifting_state",
+      "title": "Lifting State Up",
+      "href": "React/index.html#lifting_state"
+    },
+    {
+      "course": "React",
+      "id": "usereducer_hook",
+      "title": "useReducer Hook",
+      "href": "React/index.html#usereducer_hook"
+    },
+    {
+      "course": "React",
+      "id": "usecontext_hook",
+      "title": "useContext Hook",
+      "href": "React/index.html#usecontext_hook"
+    },
+    {
+      "course": "React",
+      "id": "usememo_hook",
+      "title": "useMemo Hook",
+      "href": "React/index.html#usememo_hook"
+    },
+    {
+      "course": "React",
+      "id": "usecallback_hook",
+      "title": "useCallback Hook",
+      "href": "React/index.html#usecallback_hook"
+    },
+    {
+      "course": "React",
+      "id": "useref_hook",
+      "title": "useRef Hook",
+      "href": "React/index.html#useref_hook"
+    },
+    {
+      "course": "React",
+      "id": "custom_hooks",
+      "title": "Custom Hooks",
+      "href": "React/index.html#custom_hooks"
+    },
+    {
+      "course": "React",
+      "id": "react_memo",
+      "title": "React.memo",
+      "href": "React/index.html#react_memo"
+    },
+    {
+      "course": "React",
+      "id": "fragments",
+      "title": "React Fragments",
+      "href": "React/index.html#fragments"
+    },
+    {
+      "course": "React",
+      "id": "portals",
+      "title": "Portals",
+      "href": "React/index.html#portals"
+    },
+    {
+      "course": "React",
+      "id": "error_boundaries",
+      "title": "Error Boundaries",
+      "href": "React/index.html#error_boundaries"
+    },
+    {
+      "course": "React",
+      "id": "strict_mode",
+      "title": "React Strict Mode",
+      "href": "React/index.html#strict_mode"
+    },
+    {
+      "course": "React",
+      "id": "higher_order_components",
+      "title": "Higher-Order Components",
+      "href": "React/index.html#higher_order_components"
+    },
+    {
+      "course": "React",
+      "id": "render_props",
+      "title": "Render Props",
+      "href": "React/index.html#render_props"
+    },
+    {
+      "course": "React",
+      "id": "react_router_basics",
+      "title": "React Router Basics",
+      "href": "React/index.html#react_router_basics"
+    },
+    {
+      "course": "React",
+      "id": "suspense",
+      "title": "React Suspense",
+      "href": "React/index.html#suspense"
+    },
+    {
+      "course": "React",
+      "id": "lazy_loading",
+      "title": "React.lazy",
+      "href": "React/index.html#lazy_loading"
+    },
+    {
+      "course": "React",
+      "id": "use_transition",
+      "title": "useTransition Hook",
+      "href": "React/index.html#use_transition"
+    },
+    {
+      "course": "React",
+      "id": "use_deferred_value",
+      "title": "useDeferredValue Hook",
+      "href": "React/index.html#use_deferred_value"
+    },
+    {
+      "course": "React",
+      "id": "use_id",
+      "title": "useId Hook",
+      "href": "React/index.html#use_id"
+    },
+    {
+      "course": "React",
+      "id": "react_forward_ref",
+      "title": "forwardRef",
+      "href": "React/index.html#react_forward_ref"
+    },
+    {
+      "course": "React",
+      "id": "profiler",
+      "title": "React Profiler",
+      "href": "React/index.html#profiler"
+    },
+    {
+      "course": "React",
+      "id": "controlled_vs_uncontrolled",
+      "title": "Controlled vs Uncontrolled",
+      "href": "React/index.html#controlled_vs_uncontrolled"
+    },
+    {
+      "course": "React",
+      "id": "react_children",
+      "title": "React.Children API",
+      "href": "React/index.html#react_children"
+    },
+    {
+      "course": "React",
+      "id": "pure_component",
+      "title": "PureComponent",
+      "href": "React/index.html#pure_component"
+    },
+    {
+      "course": "React",
+      "id": "custom_events",
+      "title": "SyntheticEvents",
+      "href": "React/index.html#custom_events"
+    },
+    {
+      "course": "React",
+      "id": "lifecycle_methods",
+      "title": "Class Lifecycles",
+      "href": "React/index.html#lifecycle_methods"
+    },
+    {
+      "course": "React",
+      "id": "state_batching",
+      "title": "State Batching",
+      "href": "React/index.html#state_batching"
+    },
+    {
+      "course": "React",
+      "id": "use_layout_effect",
+      "title": "useLayoutEffect",
+      "href": "React/index.html#use_layout_effect"
+    },
+    {
+      "course": "React",
+      "id": "use_imperative_handle",
+      "title": "useImperativeHandle",
+      "href": "React/index.html#use_imperative_handle"
+    },
+    {
+      "course": "React",
+      "id": "react_lazy_suspense",
+      "title": "Concurrent Rendering",
+      "href": "React/index.html#react_lazy_suspense"
+    },
+    {
+      "course": "React",
+      "id": "server_components",
+      "title": "React Server Components",
+      "href": "React/index.html#server_components"
+    },
+    {
+      "course": "React",
+      "id": "client_components",
+      "title": "Client Components",
+      "href": "React/index.html#client_components"
+    },
+    {
+      "course": "React",
+      "id": "server_actions",
+      "title": "Server Actions",
+      "href": "React/index.html#server_actions"
+    },
+    {
+      "course": "React",
+      "id": "error_boundaries_v18",
+      "title": "useActionState",
+      "href": "React/index.html#error_boundaries_v18"
+    },
+    {
+      "course": "React",
+      "id": "use_form_status",
+      "title": "useFormStatus",
+      "href": "React/index.html#use_form_status"
+    },
+    {
+      "course": "React",
+      "id": "optimistic_updates",
+      "title": "useOptimistic",
+      "href": "React/index.html#optimistic_updates"
+    },
+    {
+      "course": "React",
+      "id": "react_compiler",
+      "title": "React Compiler",
+      "href": "React/index.html#react_compiler"
+    },
+    {
+      "course": "React",
+      "id": "dom_nodes_refs",
+      "title": "Refs for DOM nodes",
+      "href": "React/index.html#dom_nodes_refs"
+    },
+    {
+      "course": "React",
+      "id": "component_composition",
+      "title": "Component Composition",
+      "href": "React/index.html#component_composition"
+    },
+    {
+      "course": "React",
+      "id": "use_callback",
+      "title": "useCallback",
+      "href": "React/index.html#use_callback"
+    },
+    {
+      "course": "React",
+      "id": "use_memo",
+      "title": "useMemo",
+      "href": "React/index.html#use_memo"
+    },
+    {
+      "course": "React",
+      "id": "forward_ref",
+      "title": "forwardRef",
+      "href": "React/index.html#forward_ref"
+    },
+    {
+      "course": "React",
+      "id": "use_debug_value",
+      "title": "useDebugValue",
+      "href": "React/index.html#use_debug_value"
+    },
+    {
+      "course": "React",
+      "id": "use_sync_external_store",
+      "title": "useSyncExternalStore",
+      "href": "React/index.html#use_sync_external_store"
+    },
+    {
+      "course": "React",
+      "id": "use_insertion_effect",
+      "title": "useInsertionEffect",
+      "href": "React/index.html#use_insertion_effect"
+    },
+    {
+      "course": "React",
+      "id": "suspense_data",
+      "title": "Suspense for Data Fetching",
+      "href": "React/index.html#suspense_data"
+    },
+    {
+      "course": "React",
+      "id": "hoc",
+      "title": "Higher-Order Components (HOC)",
+      "href": "React/index.html#hoc"
+    },
+    {
+      "course": "React",
+      "id": "compound_components",
+      "title": "Compound Components",
+      "href": "React/index.html#compound_components"
+    },
+    {
+      "course": "React",
+      "id": "controlled_components",
+      "title": "Controlled Components",
+      "href": "React/index.html#controlled_components"
+    },
+    {
+      "course": "React",
+      "id": "uncontrolled_components",
+      "title": "Uncontrolled Components",
+      "href": "React/index.html#uncontrolled_components"
+    },
+    {
+      "course": "React",
+      "id": "react_router_setup",
+      "title": "React Router: BrowserRouter",
+      "href": "React/index.html#react_router_setup"
+    },
+    {
+      "course": "React",
+      "id": "react_router_params",
+      "title": "React Router: useParams",
+      "href": "React/index.html#react_router_params"
+    },
+    {
+      "course": "React",
+      "id": "redux_pattern",
+      "title": "State: Redux Pattern",
+      "href": "React/index.html#redux_pattern"
+    },
+    {
+      "course": "React",
+      "id": "zustand_pattern",
+      "title": "State: Zustand Pattern",
+      "href": "React/index.html#zustand_pattern"
+    },
+    {
+      "course": "React",
+      "id": "react_query",
+      "title": "Data: React Query",
+      "href": "React/index.html#react_query"
+    },
+    {
+      "course": "React",
+      "id": "react_hook_form",
+      "title": "Forms: React Hook Form",
+      "href": "React/index.html#react_hook_form"
+    },
+    {
+      "course": "React",
+      "id": "styled_components",
+      "title": "Styling: Styled Components",
+      "href": "React/index.html#styled_components"
+    },
+    {
+      "course": "React",
+      "id": "tailwind_react",
+      "title": "Styling: Tailwind in React",
+      "href": "React/index.html#tailwind_react"
+    },
+    {
+      "course": "React",
+      "id": "react_testing_library",
+      "title": "Testing: React Testing Library",
+      "href": "React/index.html#react_testing_library"
+    },
+    {
+      "course": "React",
+      "id": "code_splitting",
+      "title": "Optimization: React.lazy",
+      "href": "React/index.html#code_splitting"
+    },
+    {
+      "course": "React",
+      "id": "virtualization",
+      "title": "Optimization: Virtualization",
+      "href": "React/index.html#virtualization"
+    },
+    {
+      "course": "React",
+      "id": "server_side_rendering",
+      "title": "Server-Side Rendering (SSR)",
+      "href": "React/index.html#server_side_rendering"
+    },
+    {
+      "course": "React",
+      "id": "static_site_generation",
+      "title": "Static Site Generation (SSG)",
+      "href": "React/index.html#static_site_generation"
+    },
+    {
+      "course": "React",
+      "id": "react_19_use",
+      "title": "React 19: use() API",
+      "href": "React/index.html#react_19_use"
+    },
+    {
+      "course": "React",
+      "id": "react_19_actions",
+      "title": "React 19: Actions",
+      "href": "React/index.html#react_19_actions"
+    },
+    {
+      "course": "React",
+      "id": "react_19_useactionstate",
+      "title": "React 19: useActionState",
+      "href": "React/index.html#react_19_useactionstate"
+    },
+    {
+      "course": "React",
+      "id": "react_19_useformstatus",
+      "title": "React 19: useFormStatus",
+      "href": "React/index.html#react_19_useformstatus"
+    },
+    {
+      "course": "React",
+      "id": "react_19_useoptimistic",
+      "title": "React 19: useOptimistic",
+      "href": "React/index.html#react_19_useoptimistic"
+    },
+    {
+      "course": "React",
+      "id": "profiler_api",
+      "title": "Profiler API",
+      "href": "React/index.html#profiler_api"
+    },
+    {
+      "course": "React",
+      "id": "react_cloneelement",
+      "title": "React.cloneElement",
+      "href": "React/index.html#react_cloneelement"
+    },
+    {
+      "course": "React",
+      "id": "react_isvalidelement",
+      "title": "React.isValidElement",
+      "href": "React/index.html#react_isvalidelement"
+    },
+    {
+      "course": "React",
+      "id": "context_selector",
+      "title": "Context Selector Pattern",
+      "href": "React/index.html#context_selector"
+    },
+    {
+      "course": "React",
+      "id": "state_colocation",
+      "title": "State Colocation",
+      "href": "React/index.html#state_colocation"
+    },
+    {
+      "course": "React",
+      "id": "prop_drilling",
+      "title": "Prop Drilling",
+      "href": "React/index.html#prop_drilling"
+    },
+    {
+      "course": "React",
+      "id": "separation_concerns",
+      "title": "Container/Presenter Pattern",
+      "href": "React/index.html#separation_concerns"
+    },
+    {
+      "course": "React",
+      "id": "debouncing",
+      "title": "Debouncing in React",
+      "href": "React/index.html#debouncing"
+    },
+    {
+      "course": "React",
+      "id": "throttling",
+      "title": "Throttling in React",
+      "href": "React/index.html#throttling"
+    },
+    {
+      "course": "React",
+      "id": "suspense_transition",
+      "title": "Suspense with Transition",
+      "href": "React/index.html#suspense_transition"
+    },
+    {
+      "course": "React",
+      "id": "error_boundary_fallback",
+      "title": "ErrorBoundary Fallback",
+      "href": "React/index.html#error_boundary_fallback"
+    },
+    {
+      "course": "React",
+      "id": "react_conclusion",
+      "title": "Mastery Complete",
+      "href": "React/index.html#react_conclusion"
+    },
+    {
+      "course": "React",
+      "id": "react_memo_perf",
+      "title": "React.memo",
+      "href": "React/index.html#react_memo_perf"
+    },
+    {
+      "course": "React",
+      "id": "error_boundaries_handling",
+      "title": "Error Boundaries",
+      "href": "React/index.html#error_boundaries_handling"
+    },
+    {
+      "course": "React",
+      "id": "react_portals_rendering",
+      "title": "React Portals",
+      "href": "React/index.html#react_portals_rendering"
+    },
+    {
+      "course": "React",
+      "id": "react_forward_ref_passing",
+      "title": "React.forwardRef",
+      "href": "React/index.html#react_forward_ref_passing"
+    },
+    {
+      "course": "React",
+      "id": "use_layout_effect_sync",
+      "title": "useLayoutEffect",
+      "href": "React/index.html#use_layout_effect_sync"
+    },
+    {
+      "course": "React",
+      "id": "use_deferred_value_state",
+      "title": "useDeferredValue",
+      "href": "React/index.html#use_deferred_value_state"
+    },
+    {
+      "course": "React",
+      "id": "use_transition_blocking",
+      "title": "useTransition",
+      "href": "React/index.html#use_transition_blocking"
+    },
+    {
+      "course": "React",
+      "id": "use_id_accessibility",
+      "title": "useId",
+      "href": "React/index.html#use_id_accessibility"
+    },
+    {
+      "course": "React",
+      "id": "server_components_concept",
+      "title": "Server Components",
+      "href": "React/index.html#server_components_concept"
+    },
+    {
+      "course": "React",
+      "id": "concurrent_rendering_features",
+      "title": "Concurrent Rendering",
+      "href": "React/index.html#concurrent_rendering_features"
+    },
+    {
+      "course": "React",
+      "id": "automatic_batching_18",
+      "title": "Automatic Batching",
+      "href": "React/index.html#automatic_batching_18"
+    },
+    {
+      "course": "React",
+      "id": "react_compiler_forget",
+      "title": "React Compiler",
+      "href": "React/index.html#react_compiler_forget"
+    },
+    {
+      "course": "React",
+      "id": "react_testing_library_concept",
+      "title": "React Testing",
+      "href": "React/index.html#react_testing_library_concept"
+    },
+    {
+      "course": "React",
+      "id": "react_router_v6_modern",
+      "title": "React Router v6",
+      "href": "React/index.html#react_router_v6_modern"
+    },
+    {
+      "course": "React",
+      "id": "redux_toolkit_state",
+      "title": "Redux Toolkit",
+      "href": "React/index.html#redux_toolkit_state"
+    },
+    {
+      "course": "React",
+      "id": "react_query_tanstack_server",
+      "title": "React Query / TanStack Query",
+      "href": "React/index.html#react_query_tanstack_server"
+    },
+    {
+      "course": "React",
+      "id": "nextjs_integration_framework",
+      "title": "Next.js Integration",
+      "href": "React/index.html#nextjs_integration_framework"
+    },
+    {
+      "course": "React",
+      "id": "react_performance_profiling",
+      "title": "React Performance Profiling",
+      "href": "React/index.html#react_performance_profiling"
+    },
+    {
+      "course": "Python",
+      "id": "py-1",
+      "title": "Variables, References & Memory Model",
+      "href": "Python/index.html#py-1"
+    },
+    {
+      "course": "Python",
+      "id": "py-2",
+      "title": "Strings & String Formatting (f-strings)",
+      "href": "Python/index.html#py-2"
+    },
+    {
+      "course": "Python",
+      "id": "py-3",
+      "title": "Lists & Dynamic Array Mechanics",
+      "href": "Python/index.html#py-3"
+    },
+    {
+      "course": "Python",
+      "id": "py-4",
+      "title": "Tuples & Immutability Patterns",
+      "href": "Python/index.html#py-4"
+    },
+    {
+      "course": "Python",
+      "id": "py-5",
+      "title": "Dictionaries & Hash Table Internals",
+      "href": "Python/index.html#py-5"
+    },
+    {
+      "course": "Python",
+      "id": "py-6",
+      "title": "Sets & Mathematical Set Operations",
+      "href": "Python/index.html#py-6"
+    },
+    {
+      "course": "Python",
+      "id": "py-7",
+      "title": "Type Casting & Dynamic Typing",
+      "href": "Python/index.html#py-7"
+    },
+    {
+      "course": "Python",
+      "id": "py-8",
+      "title": "Booleans & Truth Value Testing",
+      "href": "Python/index.html#py-8"
+    },
+    {
+      "course": "Python",
+      "id": "py-9",
+      "title": "Operators: Arithmetic, Bitwise & Logical",
+      "href": "Python/index.html#py-9"
+    },
+    {
+      "course": "Python",
+      "id": "py-10",
+      "title": "Conditionals & Walrus Operator (:=)",
+      "href": "Python/index.html#py-10"
+    },
+    {
+      "course": "Python",
+      "id": "py-11",
+      "title": "While Loops & Loop Else Clause",
+      "href": "Python/index.html#py-11"
+    },
+    {
+      "course": "Python",
+      "id": "py-12",
+      "title": "For Loops, range() & enumerate()",
+      "href": "Python/index.html#py-12"
+    },
+    {
+      "course": "Python",
+      "id": "py-13",
+      "title": "Functions, Default Arguments & Scope (LEGB)",
+      "href": "Python/index.html#py-13"
+    },
+    {
+      "course": "Python",
+      "id": "py-14",
+      "title": "Arbitrary Arguments: *args & **kwargs",
+      "href": "Python/index.html#py-14"
+    },
+    {
+      "course": "Python",
+      "id": "py-15",
+      "title": "Lambda Functions & Higher-Order Functions",
+      "href": "Python/index.html#py-15"
+    },
+    {
+      "course": "Python",
+      "id": "py-16",
+      "title": "List Comprehensions & Conditional Filtering",
+      "href": "Python/index.html#py-16"
+    },
+    {
+      "course": "Python",
+      "id": "py-17",
+      "title": "Dictionary & Set Comprehensions",
+      "href": "Python/index.html#py-17"
+    },
+    {
+      "course": "Python",
+      "id": "py-18",
+      "title": "Generator Functions & the yield Keyword",
+      "href": "Python/index.html#py-18"
+    },
+    {
+      "course": "Python",
+      "id": "py-19",
+      "title": "Generator Expressions vs List Comprehensions",
+      "href": "Python/index.html#py-19"
+    },
+    {
+      "course": "Python",
+      "id": "py-20",
+      "title": "First-Class Functions & Closures",
+      "href": "Python/index.html#py-20"
+    },
+    {
+      "course": "Python",
+      "id": "py-21",
+      "title": "Classes & Object-Oriented Fundamentals",
+      "href": "Python/index.html#py-21"
+    },
+    {
+      "course": "Python",
+      "id": "py-22",
+      "title": "The __init__ Constructor & self Parameter",
+      "href": "Python/index.html#py-22"
+    },
+    {
+      "course": "Python",
+      "id": "py-23",
+      "title": "Inheritance & Method Resolution Order (MRO)",
+      "href": "Python/index.html#py-23"
+    },
+    {
+      "course": "Python",
+      "id": "py-24",
+      "title": "Polymorphism & Duck Typing",
+      "href": "Python/index.html#py-24"
+    },
+    {
+      "course": "Python",
+      "id": "py-25",
+      "title": "Encapsulation, Private Members & Name Mangling",
+      "href": "Python/index.html#py-25"
+    },
+    {
+      "course": "Python",
+      "id": "py-26",
+      "title": "Dunder Magic Methods (__str__, __repr__, __eq__)",
+      "href": "Python/index.html#py-26"
+    },
+    {
+      "course": "Python",
+      "id": "py-27",
+      "title": "Property Decorators: @property, @setter & @deleter",
+      "href": "Python/index.html#py-27"
+    },
+    {
+      "course": "Python",
+      "id": "py-28",
+      "title": "Abstract Base Classes (ABC) & Interfaces",
+      "href": "Python/index.html#py-28"
+    },
+    {
+      "course": "Python",
+      "id": "py-29",
+      "title": "Dataclasses (@dataclass) & Modern Data Modeling",
+      "href": "Python/index.html#py-29"
+    },
+    {
+      "course": "Python",
+      "id": "py-30",
+      "title": "NamedTuple, TypedDict & Lightweight Records",
+      "href": "Python/index.html#py-30"
+    },
+    {
+      "course": "Python",
+      "id": "py-31",
+      "title": "Exception Handling: try, except, else & finally",
+      "href": "Python/index.html#py-31"
+    },
+    {
+      "course": "Python",
+      "id": "py-32",
+      "title": "Custom Exception Hierarchies",
+      "href": "Python/index.html#py-32"
+    },
+    {
+      "course": "Python",
+      "id": "py-33",
+      "title": "File I/O: Reading, Writing & Encodings (UTF-8)",
+      "href": "Python/index.html#py-33"
+    },
+    {
+      "course": "Python",
+      "id": "py-34",
+      "title": "Context Managers: with & contextlib Mastery",
+      "href": "Python/index.html#py-34"
+    },
+    {
+      "course": "Python",
+      "id": "py-35",
+      "title": "JSON Serialization & Deserialization",
+      "href": "Python/index.html#py-35"
+    },
+    {
+      "course": "Python",
+      "id": "py-36",
+      "title": "Modules, Packages & __all__ Exports",
+      "href": "Python/index.html#py-36"
+    },
+    {
+      "course": "Python",
+      "id": "py-37",
+      "title": "The sys & os Modules for System Interaction",
+      "href": "Python/index.html#py-37"
+    },
+    {
+      "course": "Python",
+      "id": "py-38",
+      "title": "Modern Path Handling with pathlib.Path",
+      "href": "Python/index.html#py-38"
+    },
+    {
+      "course": "Python",
+      "id": "py-39",
+      "title": "Dates, Times & Timezones (datetime & zoneinfo)",
+      "href": "Python/index.html#py-39"
+    },
+    {
+      "course": "Python",
+      "id": "py-40",
+      "title": "Math, Decimal, Fractions & Random Numbers",
+      "href": "Python/index.html#py-40"
+    },
+    {
+      "course": "Python",
+      "id": "py-41",
+      "title": "Regular Expressions & Pattern Matching (re module)",
+      "href": "Python/index.html#py-41"
+    },
+    {
+      "course": "Python",
+      "id": "py-42",
+      "title": "Specialized Containers (collections Module)",
+      "href": "Python/index.html#py-42"
+    },
+    {
+      "course": "Python",
+      "id": "py-43",
+      "title": "Iterator Building with itertools",
+      "href": "Python/index.html#py-43"
+    },
+    {
+      "course": "Python",
+      "id": "py-44",
+      "title": "Functional Utilities with functools (lru_cache)",
+      "href": "Python/index.html#py-44"
+    },
+    {
+      "course": "Python",
+      "id": "py-45",
+      "title": "Type Hinting, Annotations & Static Analysis",
+      "href": "Python/index.html#py-45"
+    },
+    {
+      "course": "Python",
+      "id": "py-46",
+      "title": "Concurrency: Threading & the GIL",
+      "href": "Python/index.html#py-46"
+    },
+    {
+      "course": "Python",
+      "id": "py-47",
+      "title": "Concurrency: Multiprocessing & Shared Memory",
+      "href": "Python/index.html#py-47"
+    },
+    {
+      "course": "Python",
+      "id": "py-48",
+      "title": "Asynchronous Programming: asyncio & async/await",
+      "href": "Python/index.html#py-48"
+    },
+    {
+      "course": "Python",
+      "id": "py-49",
+      "title": "High-Level Thread & Process Pools (concurrent.futures)",
+      "href": "Python/index.html#py-49"
+    },
+    {
+      "course": "Python",
+      "id": "py-50",
+      "title": "Web Scraping & HTML Parsing (BeautifulSoup4)",
+      "href": "Python/index.html#py-50"
+    },
+    {
+      "course": "Python",
+      "id": "py-51",
+      "title": "Virtual Environments (venv, uv, virtualenv)",
+      "href": "Python/index.html#py-51"
+    },
+    {
+      "course": "Python",
+      "id": "py-52",
+      "title": "Pip & Dependency Management",
+      "href": "Python/index.html#py-52"
+    },
+    {
+      "course": "Python",
+      "id": "py-53",
+      "title": "Modern Project Configuration (pyproject.toml)",
+      "href": "Python/index.html#py-53"
+    },
+    {
+      "course": "Python",
+      "id": "py-54",
+      "title": "Application Logging (logging Module)",
+      "href": "Python/index.html#py-54"
+    },
+    {
+      "course": "Python",
+      "id": "py-55",
+      "title": "Configuration Management: dotenv & pydantic-settings",
+      "href": "Python/index.html#py-55"
+    },
+    {
+      "course": "Python",
+      "id": "py-56",
+      "title": "Unit Testing with unittest",
+      "href": "Python/index.html#py-56"
+    },
+    {
+      "course": "Python",
+      "id": "py-57",
+      "title": "Modern Testing with pytest",
+      "href": "Python/index.html#py-57"
+    },
+    {
+      "course": "Python",
+      "id": "py-58",
+      "title": "Mocking & Monkeypatching (unittest.mock)",
+      "href": "Python/index.html#py-58"
+    },
+    {
+      "course": "Python",
+      "id": "py-59",
+      "title": "Profiling & Benchmarking (cProfile & timeit)",
+      "href": "Python/index.html#py-59"
+    },
+    {
+      "course": "Python",
+      "id": "py-60",
+      "title": "Interactive Debugging with pdb & breakpoint()",
+      "href": "Python/index.html#py-60"
+    },
+    {
+      "course": "Python",
+      "id": "py-61",
+      "title": "Socket Programming: TCP & UDP Sockets",
+      "href": "Python/index.html#py-61"
+    },
+    {
+      "course": "Python",
+      "id": "py-62",
+      "title": "Modern HTTP Clients (requests & httpx)",
+      "href": "Python/index.html#py-62"
+    },
+    {
+      "course": "Python",
+      "id": "py-63",
+      "title": "Real-Time WebSockets in Python",
+      "href": "Python/index.html#py-63"
+    },
+    {
+      "course": "Python",
+      "id": "py-64",
+      "title": "Consuming REST APIs, Rate Limiting & Auth",
+      "href": "Python/index.html#py-64"
+    },
+    {
+      "course": "Python",
+      "id": "py-65",
+      "title": "Building Async APIs with FastAPI",
+      "href": "Python/index.html#py-65"
+    },
+    {
+      "course": "Python",
+      "id": "py-66",
+      "title": "Flask Microframework Fundamentals",
+      "href": "Python/index.html#py-66"
+    },
+    {
+      "course": "Python",
+      "id": "py-67",
+      "title": "Flask Blueprints, Jinja2 & Middleware",
+      "href": "Python/index.html#py-67"
+    },
+    {
+      "course": "Python",
+      "id": "py-68",
+      "title": "Django Architecture: The MVT Pattern",
+      "href": "Python/index.html#py-68"
+    },
+    {
+      "course": "Python",
+      "id": "py-69",
+      "title": "Django ORM: Models, Fields & Migrations",
+      "href": "Python/index.html#py-69"
+    },
+    {
+      "course": "Python",
+      "id": "py-70",
+      "title": "SQLAlchemy: Core & Declarative ORM",
+      "href": "Python/index.html#py-70"
+    },
+    {
+      "course": "Python",
+      "id": "py-71",
+      "title": "NumPy: The ndarray & Vectorization",
+      "href": "Python/index.html#py-71"
+    },
+    {
+      "course": "Python",
+      "id": "py-72",
+      "title": "NumPy: Indexing, Slicing & Broadcasting",
+      "href": "Python/index.html#py-72"
+    },
+    {
+      "course": "Python",
+      "id": "py-73",
+      "title": "Pandas: Series, DataFrames & Ingestion",
+      "href": "Python/index.html#py-73"
+    },
+    {
+      "course": "Python",
+      "id": "py-74",
+      "title": "Pandas: Data Cleaning & Missing Values",
+      "href": "Python/index.html#py-74"
+    },
+    {
+      "course": "Python",
+      "id": "py-75",
+      "title": "Pandas: GroupBy, Aggregations & Pivot Tables",
+      "href": "Python/index.html#py-75"
+    },
+    {
+      "course": "Python",
+      "id": "py-76",
+      "title": "Data Visualization with Matplotlib",
+      "href": "Python/index.html#py-76"
+    },
+    {
+      "course": "Python",
+      "id": "py-77",
+      "title": "Statistical Visualization with Seaborn",
+      "href": "Python/index.html#py-77"
+    },
+    {
+      "course": "Python",
+      "id": "py-78",
+      "title": "Machine Learning Basics with Scikit-Learn",
+      "href": "Python/index.html#py-78"
+    },
+    {
+      "course": "Python",
+      "id": "py-79",
+      "title": "Feature Scaling & Machine Learning Pipelines",
+      "href": "Python/index.html#py-79"
+    },
+    {
+      "course": "Python",
+      "id": "py-80",
+      "title": "Model Evaluation: Precision, Recall & Cross-Validation",
+      "href": "Python/index.html#py-80"
+    },
+    {
+      "course": "Python",
+      "id": "py-81",
+      "title": "Command-Line Development with argparse",
+      "href": "Python/index.html#py-81"
+    },
+    {
+      "course": "Python",
+      "id": "py-82",
+      "title": "Modern CLI Apps with Click & Rich",
+      "href": "Python/index.html#py-82"
+    },
+    {
+      "course": "Python",
+      "id": "py-83",
+      "title": "Security & Cryptography: hashlib, hmac & secrets",
+      "href": "Python/index.html#py-83"
+    },
+    {
+      "course": "Python",
+      "id": "py-84",
+      "title": "Image Processing with Pillow (PIL)",
+      "href": "Python/index.html#py-84"
+    },
+    {
+      "course": "Python",
+      "id": "py-85",
+      "title": "PDF Generation & Manipulation",
+      "href": "Python/index.html#py-85"
+    },
+    {
+      "course": "Python",
+      "id": "py-86",
+      "title": "Python Descriptors: __get__, __set__ & __delete__",
+      "href": "Python/index.html#py-86"
+    },
+    {
+      "course": "Python",
+      "id": "py-87",
+      "title": "Metaclasses & type.__new__",
+      "href": "Python/index.html#py-87"
+    },
+    {
+      "course": "Python",
+      "id": "py-88",
+      "title": "Class Customization with __init_subclass__",
+      "href": "Python/index.html#py-88"
+    },
+    {
+      "course": "Python",
+      "id": "py-89",
+      "title": "Memory Optimization with __slots__",
+      "href": "Python/index.html#py-89"
+    },
+    {
+      "course": "Python",
+      "id": "py-90",
+      "title": "Weak References & the weakref Module",
+      "href": "Python/index.html#py-90"
+    },
+    {
+      "course": "Python",
+      "id": "py-91",
+      "title": "Garbage Collection & Cycle Detection (gc module)",
+      "href": "Python/index.html#py-91"
+    },
+    {
+      "course": "Python",
+      "id": "py-92",
+      "title": "Design Patterns: Creational (Singleton & Factory)",
+      "href": "Python/index.html#py-92"
+    },
+    {
+      "course": "Python",
+      "id": "py-93",
+      "title": "Design Patterns: Structural & Behavioral (Observer & Strategy)",
+      "href": "Python/index.html#py-93"
+    },
+    {
+      "course": "Python",
+      "id": "py-94",
+      "title": "SOLID Design Principles in Python",
+      "href": "Python/index.html#py-94"
+    },
+    {
+      "course": "Python",
+      "id": "py-95",
+      "title": "C Extensions & ctypes / cffi Interoperability",
+      "href": "Python/index.html#py-95"
+    },
+    {
+      "course": "Python",
+      "id": "py-96",
+      "title": "Python 3.10-3.13 Structural Pattern Matching",
+      "href": "Python/index.html#py-96"
+    },
+    {
+      "course": "Python",
+      "id": "py-97",
+      "title": "Python 3.11-3.13: Exception Groups & except*",
+      "href": "Python/index.html#py-97"
+    },
+    {
+      "course": "Python",
+      "id": "py-98",
+      "title": "Performance Optimization: Bytecode & dis Module",
+      "href": "Python/index.html#py-98"
+    },
+    {
+      "course": "Python",
+      "id": "py-99",
+      "title": "Building Python Packages (Wheels & PyPI Publishing)",
+      "href": "Python/index.html#py-99"
+    },
+    {
+      "course": "Python",
+      "id": "py-100",
+      "title": "Python Zen & The Art of Pythonic Mastery",
+      "href": "Python/index.html#py-100"
+    },
+    {
+      "course": "TypeScript",
+      "id": "type-annotations",
+      "title": "Primitive Types & Type Annotations",
+      "href": "TypeScript/index.html#type-annotations"
+    },
+    {
+      "course": "TypeScript",
+      "id": "interfaces",
+      "title": "Interfaces & Shape Contracts",
+      "href": "TypeScript/index.html#interfaces"
+    },
+    {
+      "course": "TypeScript",
+      "id": "type-aliases",
+      "title": "Type Aliases & Union Combinations",
+      "href": "TypeScript/index.html#type-aliases"
+    },
+    {
+      "course": "TypeScript",
+      "id": "union-types",
+      "title": "Union Types & Narrowing",
+      "href": "TypeScript/index.html#union-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "intersection-types",
+      "title": "Intersection Types & Composition",
+      "href": "TypeScript/index.html#intersection-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "literal-types",
+      "title": "Literal Types & Exact Values",
+      "href": "TypeScript/index.html#literal-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "enums",
+      "title": "Enums & Const Enums",
+      "href": "TypeScript/index.html#enums"
+    },
+    {
+      "course": "TypeScript",
+      "id": "tuples",
+      "title": "Tuples & Labeled Tuple Elements",
+      "href": "TypeScript/index.html#tuples"
+    },
+    {
+      "course": "TypeScript",
+      "id": "generics",
+      "title": "Generics & Parameterized Types",
+      "href": "TypeScript/index.html#generics"
+    },
+    {
+      "course": "TypeScript",
+      "id": "generic-constraints",
+      "title": "Generic Constraints & keyof Extends",
+      "href": "TypeScript/index.html#generic-constraints"
+    },
+    {
+      "course": "TypeScript",
+      "id": "utility-types-partial-required-readonly",
+      "title": "Utility Types: Partial, Required & Readonly",
+      "href": "TypeScript/index.html#utility-types-partial-required-readonly"
+    },
+    {
+      "course": "TypeScript",
+      "id": "utility-types-pick-omit-record",
+      "title": "Utility Types: Pick, Omit & Record",
+      "href": "TypeScript/index.html#utility-types-pick-omit-record"
+    },
+    {
+      "course": "TypeScript",
+      "id": "conditional-types",
+      "title": "Conditional Types (T extends U ? X : Y)",
+      "href": "TypeScript/index.html#conditional-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "mapped-types",
+      "title": "Mapped Types & Key Remapping",
+      "href": "TypeScript/index.html#mapped-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "template-literal-types",
+      "title": "Template Literal Types",
+      "href": "TypeScript/index.html#template-literal-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "type-guards",
+      "title": "Type Guards & Custom Predicates (is)",
+      "href": "TypeScript/index.html#type-guards"
+    },
+    {
+      "course": "TypeScript",
+      "id": "discriminated-unions",
+      "title": "Discriminated Unions & Exhaustiveness",
+      "href": "TypeScript/index.html#discriminated-unions"
+    },
+    {
+      "course": "TypeScript",
+      "id": "type-assertions",
+      "title": "Type Assertions & Non-Null Assertion",
+      "href": "TypeScript/index.html#type-assertions"
+    },
+    {
+      "course": "TypeScript",
+      "id": "declaration-files-dts",
+      "title": "Declaration Files (.d.ts) & Ambient Declarations",
+      "href": "TypeScript/index.html#declaration-files-dts"
+    },
+    {
+      "course": "TypeScript",
+      "id": "namespaces-and-modules",
+      "title": "Namespaces vs ES Modules",
+      "href": "TypeScript/index.html#namespaces-and-modules"
+    },
+    {
+      "course": "TypeScript",
+      "id": "decorators",
+      "title": "Decorators (Stage 3 & Experimental)",
+      "href": "TypeScript/index.html#decorators"
+    },
+    {
+      "course": "TypeScript",
+      "id": "abstract-classes",
+      "title": "Abstract Classes & Polymorphism",
+      "href": "TypeScript/index.html#abstract-classes"
+    },
+    {
+      "course": "TypeScript",
+      "id": "access-modifiers",
+      "title": "Access Modifiers: public, private, protected & #",
+      "href": "TypeScript/index.html#access-modifiers"
+    },
+    {
+      "course": "TypeScript",
+      "id": "readonly-and-const-assertions",
+      "title": "Readonly Properties & as const Assertions",
+      "href": "TypeScript/index.html#readonly-and-const-assertions"
+    },
+    {
+      "course": "TypeScript",
+      "id": "index-signatures",
+      "title": "Index Signatures & Dynamic Keys",
+      "href": "TypeScript/index.html#index-signatures"
+    },
+    {
+      "course": "TypeScript",
+      "id": "function-overloads",
+      "title": "Function Overloads",
+      "href": "TypeScript/index.html#function-overloads"
+    },
+    {
+      "course": "TypeScript",
+      "id": "infer-keyword",
+      "title": "The infer Keyword in Conditional Types",
+      "href": "TypeScript/index.html#infer-keyword"
+    },
+    {
+      "course": "TypeScript",
+      "id": "satisfies-operator",
+      "title": "The satisfies Operator (TS 4.9+)",
+      "href": "TypeScript/index.html#satisfies-operator"
+    },
+    {
+      "course": "TypeScript",
+      "id": "tsconfigjson",
+      "title": "tsconfig.json Compiler Mastery",
+      "href": "TypeScript/index.html#tsconfigjson"
+    },
+    {
+      "course": "TypeScript",
+      "id": "typescript-with-react",
+      "title": "TypeScript with React",
+      "href": "TypeScript/index.html#typescript-with-react"
+    },
+    {
+      "course": "TypeScript",
+      "id": "typescript-with-node",
+      "title": "TypeScript with Node.js & Express",
+      "href": "TypeScript/index.html#typescript-with-node"
+    },
+    {
+      "course": "TypeScript",
+      "id": "strict-mode",
+      "title": "Strict Mode Flags & Soundness",
+      "href": "TypeScript/index.html#strict-mode"
+    },
+    {
+      "course": "TypeScript",
+      "id": "type-narrowing-cfa",
+      "title": "Type Narrowing & Control Flow Analysis",
+      "href": "TypeScript/index.html#type-narrowing-cfa"
+    },
+    {
+      "course": "TypeScript",
+      "id": "keyof-typeof-operators",
+      "title": "keyof & typeof Type Operators",
+      "href": "TypeScript/index.html#keyof-typeof-operators"
+    },
+    {
+      "course": "TypeScript",
+      "id": "returntype-parameters-utilities",
+      "title": "ReturnType & Parameters Utilities",
+      "href": "TypeScript/index.html#returntype-parameters-utilities"
+    },
+    {
+      "course": "TypeScript",
+      "id": "string-manipulation-types",
+      "title": "Intrinsic String Manipulation Types",
+      "href": "TypeScript/index.html#string-manipulation-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "symbols-and-unique-symbol",
+      "title": "Symbols & unique symbol",
+      "href": "TypeScript/index.html#symbols-and-unique-symbol"
+    },
+    {
+      "course": "TypeScript",
+      "id": "module-augmentation",
+      "title": "Module Augmentation & Declaration Merging",
+      "href": "TypeScript/index.html#module-augmentation"
+    },
+    {
+      "course": "TypeScript",
+      "id": "triple-slash-directives",
+      "title": "Triple-Slash Directives",
+      "href": "TypeScript/index.html#triple-slash-directives"
+    },
+    {
+      "course": "TypeScript",
+      "id": "project-references",
+      "title": "Project References & Composite Builds",
+      "href": "TypeScript/index.html#project-references"
+    },
+    {
+      "course": "TypeScript",
+      "id": "path-mapping",
+      "title": "Path Mapping & Module Resolution",
+      "href": "TypeScript/index.html#path-mapping"
+    },
+    {
+      "course": "TypeScript",
+      "id": "testing-typescript",
+      "title": "Testing TypeScript with Vitest & Jest",
+      "href": "TypeScript/index.html#testing-typescript"
+    },
+    {
+      "course": "TypeScript",
+      "id": "compiler-performance",
+      "title": "Compiler Performance & Optimization",
+      "href": "TypeScript/index.html#compiler-performance"
+    },
+    {
+      "course": "TypeScript",
+      "id": "migration-js-to-ts",
+      "title": "Migrating from JavaScript to TypeScript",
+      "href": "TypeScript/index.html#migration-js-to-ts"
+    },
+    {
+      "course": "TypeScript",
+      "id": "builder-pattern",
+      "title": "Generic Builder & Fluent API Patterns",
+      "href": "TypeScript/index.html#builder-pattern"
+    },
+    {
+      "course": "TypeScript",
+      "id": "branded-types",
+      "title": "Branded Types & Nominal Typing",
+      "href": "TypeScript/index.html#branded-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "recursive-types",
+      "title": "Recursive Types & JSON Representation",
+      "href": "TypeScript/index.html#recursive-types"
+    },
+    {
+      "course": "TypeScript",
+      "id": "async-awaited",
+      "title": "Asynchronous Types & Awaited<T>",
+      "href": "TypeScript/index.html#async-awaited"
+    },
+    {
+      "course": "TypeScript",
+      "id": "unknown-never-any",
+      "title": "The Type Hierarchy: unknown, never & any",
+      "href": "TypeScript/index.html#unknown-never-any"
+    },
+    {
+      "course": "TypeScript",
+      "id": "covariance-contravariance",
+      "title": "Type Variance: Covariance & Contravariance",
+      "href": "TypeScript/index.html#covariance-contravariance"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-1",
+      "title": "Variables, Mutability & Shadowing",
+      "href": "Rust/index.html#rust-1"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-2",
+      "title": "Scalar & Compound Data Types",
+      "href": "Rust/index.html#rust-2"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-3",
+      "title": "Functions & Expression-Based Syntax",
+      "href": "Rust/index.html#rust-3"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-4",
+      "title": "Control Flow: if, loop, while & for",
+      "href": "Rust/index.html#rust-4"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-5",
+      "title": "Packages, Crates & Module Hierarchy",
+      "href": "Rust/index.html#rust-5"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-6",
+      "title": "Cargo & Dependency Ecosystem",
+      "href": "Rust/index.html#rust-6"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-7",
+      "title": "The 3 Laws of Ownership",
+      "href": "Rust/index.html#rust-7"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-8",
+      "title": "References & Borrowing Rules",
+      "href": "Rust/index.html#rust-8"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-9",
+      "title": "Slices & Memory Views (&str, &[T])",
+      "href": "Rust/index.html#rust-9"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-10",
+      "title": "Lifetimes & Lifetime Elision",
+      "href": "Rust/index.html#rust-10"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-11",
+      "title": "Static Lifetimes & Advanced Bounds",
+      "href": "Rust/index.html#rust-11"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-12",
+      "title": "Structs & Implementation Blocks (impl)",
+      "href": "Rust/index.html#rust-12"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-13",
+      "title": "Enums & Algebraic Data Types",
+      "href": "Rust/index.html#rust-13"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-14",
+      "title": "Pattern Matching & match Expressions",
+      "href": "Rust/index.html#rust-14"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-15",
+      "title": "Option<T> & The Elimination of Null",
+      "href": "Rust/index.html#rust-15"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-16",
+      "title": "Result<T, E> & The ? Operator",
+      "href": "Rust/index.html#rust-16"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-17",
+      "title": "Traits & Shared Interfaces",
+      "href": "Rust/index.html#rust-17"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-18",
+      "title": "Generics & Trait Bounds (where)",
+      "href": "Rust/index.html#rust-18"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-19",
+      "title": "Trait Objects & Dynamic Dispatch (dyn Trait)",
+      "href": "Rust/index.html#rust-19"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-20",
+      "title": "impl Trait & Abstract Return Types",
+      "href": "Rust/index.html#rust-20"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-21",
+      "title": "Closures & Anonymous Functions",
+      "href": "Rust/index.html#rust-21"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-22",
+      "title": "Iterators & Functional Pipelines",
+      "href": "Rust/index.html#rust-22"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-23",
+      "title": "Box<T> Heap Allocation & Indirection",
+      "href": "Rust/index.html#rust-23"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-24",
+      "title": "Rc<T> & Arc<T> Reference Counting",
+      "href": "Rust/index.html#rust-24"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-25",
+      "title": "Interior Mutability (Cell & RefCell)",
+      "href": "Rust/index.html#rust-25"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-26",
+      "title": "Threads & Concurrency (thread::spawn)",
+      "href": "Rust/index.html#rust-26"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-27",
+      "title": "Message Passing via Channels (mpsc)",
+      "href": "Rust/index.html#rust-27"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-28",
+      "title": "Shared State Concurrency (Mutex & RwLock)",
+      "href": "Rust/index.html#rust-28"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-29",
+      "title": "Send & Sync Concurrency Markers",
+      "href": "Rust/index.html#rust-29"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-30",
+      "title": "Async/Await & Futures (Tokio Runtime)",
+      "href": "Rust/index.html#rust-30"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-31",
+      "title": "Automated Unit & Integration Testing",
+      "href": "Rust/index.html#rust-31"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-32",
+      "title": "Declarative Macros (macro_rules!)",
+      "href": "Rust/index.html#rust-32"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-33",
+      "title": "Procedural & Derive Macros",
+      "href": "Rust/index.html#rust-33"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-34",
+      "title": "Unsafe Rust & Raw Pointers (*const T, *mut T)",
+      "href": "Rust/index.html#rust-34"
+    },
+    {
+      "course": "Rust",
+      "id": "rust-35",
+      "title": "Zero-Cost Abstractions & LLVM Optimization",
+      "href": "Rust/index.html#rust-35"
+    }
+  ]
+}

@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: '22'
       - name: Validate typed curriculum data and local routes
-        run: npm run validate:curriculum && npm test
+        run: npm run validate:curriculum && npm run validate:search && npm test
       - name: Install build dependencies
         run: npm install --ignore-scripts --no-audit --no-fund
       - name: Check TypeScript types
