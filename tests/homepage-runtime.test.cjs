@@ -31,3 +31,12 @@ test('homepage search and sharing metadata use official public website', () => {
   assert.match(html, /LangSteps is a free online programming learning website/);
   assert.match(html, /<meta property="og:url" content="https:\/\/sanskarin\.github\.io\/LangSteps\/">/);
 });
+
+test('homepage uses genuine learning links instead of unsupported engagement claims', () => {
+  for (const route of ['languages.html','learning-paths.html','search.html']) {
+    assert.ok(html.includes('href="'+route+'"'),route+' must be discoverable');
+  }
+  assert.match(html,/id="learning-method-heading"/);
+  assert.doesNotMatch(html,/id="testimonialCarousel"|id="newsletterForm"|wdm-subscribers/);
+  assert.doesNotMatch(html,/<div class="os-stat-value">/);
+});
