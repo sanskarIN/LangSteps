@@ -19,7 +19,7 @@
             `${slug}/index.html`, `${slug}/data.js`,
             'curriculum/learning.css', 'curriculum/progress.js',
             'curriculum/navigation.js', 'curriculum/learning.js',
-            'curriculum/offline-register.js', 'site/theme-init.js', 'site/reader.js', ...shared
+            'curriculum/offline-register.js', 'site/theme-init.js', 'site/reader.js', 'site/highlight.js', ...shared
         ],
         external: false
     });

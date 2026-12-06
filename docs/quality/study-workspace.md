@@ -14,3 +14,5 @@ This branch is a repository-native implementation of the same design direction a
 
 ## Follow-up implementation
 The discovery, reader and theme scripts now have strict TypeScript sources, checked-in compiler output and a CI regeneration gate. Search supports arrow-key navigation and Escape. The homepage and directory provide a locally stored resume link for the most recently displayed guided lesson and a clear control. The offline registration script derives the worker URL from the loaded script, so it works under the repository prefix on both root and nested pages. These improvements still require real browser CI verification.
+
+Guided Go, SQL and C# examples now have dependency-free lexical highlighting, with text-preservation tests. This is a lightweight display tokenizer, not a language parser; complex language-specific string and literal formats may not be fully highlighted. Original code, copy controls and lesson data remain unchanged.

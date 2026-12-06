@@ -43,7 +43,7 @@ jobs:
       - name: Compile online banner and verify tracked output
         run: npm run build:online && git diff --exit-code -- online-status.js
       - name: Compile study workspace and verify checked-in browser assets
-        run: npm run build:study && git diff --exit-code -- site/reader.js site/discovery.js site/theme-init.js
+        run: npm run build:study && git diff --exit-code -- site/reader.js site/discovery.js site/theme-init.js site/highlight.js
       - name: Compile TypeScript
         run: npm run build
 

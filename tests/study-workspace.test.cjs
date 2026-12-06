@@ -60,3 +60,24 @@ test('offline registration resolves from script URL, not the current page', asyn
   }
   assert.deepEqual(calls, Array.from({length:2},()=>['https://example.test/LangSteps/sw.js','https://example.test/LangSteps/']));
 });
+
+test('syntax display preserves every code character and classifies common tokens', () => {
+  const context = { window: {} };
+  vm.runInNewContext(read('site/highlight.js'), context);
+  const tokenize = context.window.LangStepsSyntax.tokenize;
+  const examples = [
+    ['Go', 'package main\n// example\nvar x = 0x1f\nfmt.Println(\u0060hello\u0060)'],
+    ['SQL', "SELECT 'it''s' FROM students -- note\nWHERE score >= 1.5"],
+    ['C#', 'public static void Main() { Console.WriteLine("Hello\\nworld"); }'],
+    ['Go','/* incomplete'], ['C#','"unterminated'], ['constructor','plain'], ['SQL','']
+  ];
+  for (const [language, code] of examples) assert.equal(tokenize(code,language).map(t=>t.text).join(''),code);
+  assert.equal(tokenize('SELECT','SQL')[0].kind,'keyword');
+  assert.equal(tokenize("'it''s'",'SQL')[0].kind,'string');
+  assert.equal(tokenize('// comment','Go')[0].kind,'comment');
+  assert.equal(tokenize('1.5','C#')[0].kind,'number');
+});
+test('highlighting is present in each guided page and its offline asset lists', () => {
+  for (const name of ['Go','SQL','CSharp']) assert.match(read(name+'/index.html'),/\.\.\/site\/highlight\.js/);
+  for (const name of ['src/sw.ts','sw.js','src/curriculum/offline-library.ts','curriculum/offline-library.js']) assert.ok(read(name).includes('site/highlight.js'));
+});
