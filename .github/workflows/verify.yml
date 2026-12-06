@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: '22'
       - name: Validate typed curriculum data and local routes
-        run: npm run validate:curriculum && npm test
+        run: npm run validate:curriculum && npm run validate:search && npm test
       - name: Install build dependencies
         run: npm install --ignore-scripts --no-audit --no-fund
       - name: Check TypeScript types
@@ -42,6 +42,8 @@ jobs:
         run: npm run build:sw && git diff --exit-code -- sw.js
       - name: Compile online banner and verify tracked output
         run: npm run build:online && git diff --exit-code -- online-status.js
+      - name: Compile study workspace and verify checked-in browser assets
+        run: npm run build:study && git diff --exit-code -- site/reader.js site/discovery.js site/theme-init.js site/highlight.js site/concept-search.js
       - name: Compile TypeScript
         run: npm run build
 

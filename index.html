@@ -1910,9 +1910,12 @@
         }
     </style>
 <link rel="stylesheet" href="./online-status.css">
+<link rel="stylesheet" href="site/study.css">
+<script defer src="site/reader.js"></script>
 </head>
 
-<body>
+<body class="ls-home">
+<a class="ls-skip" href="#ls-home-main">Skip to content</a>
 
     <!-- 3. ANIMATED BACKGROUND -->
     <div class="bg-shapes">
@@ -1943,7 +1946,7 @@
                 LangSteps
             </a>
 
-            <div class="nav-links">
+            <div class="nav-links"><a href="languages.html">Languages</a><a href="learning-paths.html">Paths</a><a href="search.html">Search</a>
                 <a href="#modules">Modules</a>
                 <a href="./offline-library.html">Offline Library</a>
                 <a href="Python/index.html">Python 100</a>
@@ -1958,7 +1961,7 @@
                     Sanskar</a>
             </div>
 
-            <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu">
+            <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     stroke-linecap="round" stroke-linejoin="round">
                     <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -1969,7 +1972,7 @@
         </div>
 
         <!-- Mobile Nav -->
-        <div id="mobileNav" class="mobile-nav">
+        <div id="mobileNav" class="mobile-nav"><a class="mobile-link" href="languages.html">Languages</a><a class="mobile-link" href="learning-paths.html">Paths</a><a class="mobile-link" href="search.html">Search</a>
             <a href="#modules" class="mobile-link">HTML Mastery</a>
             <a href="#modules" class="mobile-link">CSS Mastery</a>
             <a href="#modules" class="mobile-link">JavaScript Mastery</a>
@@ -1983,71 +1986,21 @@
     </nav>
 
     <!-- 7. HERO SECTION -->
-    <main>
-        <section class="hero">
-            <div class="hero-badge">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                </svg>
-                Open Source • Free Programming Education
-            </div>
+    <main id="ls-home-main" tabindex="-1">
+        <section class="hero"><div><p class="ls-kicker">Open-source programming education</p><h1>Learn programming.<br>One step at a time.</h1><p class="hero-subtitle">Build your knowledge through real courses, guided lessons, practical examples and revision tools.</p><div class="hero-ctas"><a class="ls-button" href="#modules">Start learning</a><a class="btn btn-secondary" href="learning-paths.html">Explore paths</a><a class="btn btn-secondary" href="https://github.com/sanskarIN/LangSteps">GitHub</a><button class="btn btn-secondary" type="button" onclick="openDonate()">Support</button></div></div><div class="ls-code-window"><p>Python / first_steps.py</p><pre><code>topics = ["Read", "Practice", "Review"]
 
-            <h1>Master Multi-Language Coding <br><span class="gradient-text">Like a Pro</span></h1>
+for step in topics:
+    print(step)
 
-            <div class="hero-subtitle">
-                <span id="typing-text" class="typing-text"></span>
-            </div>
-
-            <div class="hero-stats" id="stats-container">
-                <div class="stat-card">
-                    <span class="stat-value" data-target="900">0</span>
-                    <span class="stat-label">Concepts</span>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-value" data-target="10">0</span>
-                    <span class="stat-label">Modules</span>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-value" data-target="100">0</span>
-                    <span class="stat-label">% Free</span>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-value">∞</span>
-                    <span class="stat-label">Open Source</span>
-                </div>
-            </div>
-
-            <div class="hero-ctas">
-                <a href="#modules" class="btn btn-primary">Start Learning →</a>
-                <a href="https://github.com/sanskarIN/LangSteps" target="_blank"
-                    class="btn btn-secondary">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                        </polygon>
-                    </svg>
-                    Star on GitHub
-                </a>
-                <button onclick="openDonate()" class="btn btn-donate">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path>
-                        <line x1="12" y1="18" x2="12" y2="22"></line>
-                        <line x1="12" y1="2" x2="12" y2="6"></line>
-                    </svg>
-                    Donate
-                </button>
-            </div>
-        </section>
+# Read
+# Practice
+# Review</code></pre></div></section>
 
         <!-- 8. MODULES GRID -->
-        <section id="modules" class="section-container">
+        <section class="ls-resume" data-ls-resume hidden aria-label="Continue learning"><div><strong>Continue learning</strong><p>Your most recently viewed guided lesson, saved on this device.</p></div><a class="ls-button" href="languages.html">Resume lesson</a><button type="button">Clear recent lesson</button></section>
+<section id="modules" class="section-container">
             <div class="section-heading">
-                <h2>Choose Your Path</h2>
+                <h2>Choose a programming course</h2><p><a href="languages.html">Browse all courses</a></p>
             </div>
 
             <div class="modules-grid">
@@ -2358,42 +2311,20 @@
         </section>
 
 
-        <!-- OPEN SOURCE STATS SECTION -->
-        <section class="stats-section">
-            <div class="section-container" style="padding: 0 24px;">
+        <!-- VERIFIED LEARNING WORKSPACE -->
+        <section class="stats-section" aria-labelledby="learning-method-heading">
+            <div class="section-container">
                 <div class="section-heading">
-                    <h2 class="features-title">Open Source & Free Forever</h2>
-                    <p style="color: var(--text2); margin-top: 16px;">Built by the community, for the community.</p>
+                    <p class="ls-kicker">How LangSteps works</p>
+                    <h2 id="learning-method-heading">Explore, practice, and keep learning</h2>
+                    <p>Follow real course content at your own pace. Study lessons, explore examples, and practice using the tools already available on LangSteps.</p>
                 </div>
-                <div class="os-stats-grid">
-                    <div class="os-stat-card">
-                        <div class="os-stat-value">600+</div>
-                        <div class="stat-label">Commits</div>
-                    </div>
-                    <div class="os-stat-card">
-                        <div class="os-stat-value">120+</div>
-                        <div class="stat-label">Pages</div>
-                    </div>
-                    <div class="os-stat-card">
-                        <div class="os-stat-value">1,000+</div>
-                        <div class="stat-label">Concepts</div>
-                    </div>
-                    <div class="os-stat-card">
-                        <div class="os-stat-value">25+</div>
-                        <div class="stat-label">Themes</div>
-                    </div>
-                    <div class="os-stat-card">
-                        <div class="os-stat-value">20+</div>
-                        <div class="stat-label">React Concepts</div>
-                    </div>
-                    <div class="os-stat-card">
-                        <div class="os-stat-value">100%</div>
-                        <div class="stat-label">Free</div>
-                    </div>
+                <div class="ls-home-method">
+                    <article><h3>1. Choose a language</h3><p>Discover the existing web, programming, systems, and database courses.</p><a href="languages.html">Browse courses</a></article>
+                    <article><h3>2. Follow a path</h3><p>Build foundations in a practical order with links to available learning material.</p><a href="learning-paths.html">View learning paths</a></article>
+                    <article><h3>3. Find the next concept</h3><p>Search guided lessons and existing language concepts by their real titles.</p><a href="search.html">Search lessons</a></article>
                 </div>
-                <div style="margin-top: 40px;">
-                    <a href="https://github.com/sanskarIN/LangSteps" target="_blank" class="btn btn-secondary">View GitHub Repository</a>
-                </div>
+                <p><a href="https://github.com/sanskarIN/LangSteps">View the source and contribute on GitHub</a></p>
             </div>
         </section>
 
@@ -2407,9 +2338,8 @@
                 <div class="features-grid">
                     <div class="feature-card">
                         <div class="feature-icon">🚀</div>
-                        <h4>Zero Dependencies</h4>
-                        <p>No build tools, no npm, no server required. Just open the files in your browser and start
-                            learning immediately without setup friction.</p>
+                        <h4>Static-first course reading</h4>
+                        <p>Core reading and guided lessons work on static hosting. Some optional code editors, integrations and examples require internet access.</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">🎨</div>
@@ -2445,154 +2375,7 @@
             </div>
         </section>
 
-        <!-- 9b. TESTIMONIALS SECTION -->
-        <section class="testimonials-section">
-            <div class="section-container" style="padding: 0 24px;">
-                <div class="section-heading">
-                    <h2>💬 What Developers Say</h2>
-                </div>
-            </div>
-            <!-- Carousel Container -->
-            <div style="position: relative; max-width: 1280px; margin: 0 auto; overflow: hidden;">
-                <div id="testimonialCarousel" style="display: flex; transition: transform 0.5s ease-in-out; gap: 24px; padding: 24px;">
-                    <!-- Card 1 -->
-                    <div class="testimonial-card" style="flex: 0 0 calc(33.333% - 16px); min-width: 300px;">
-                        <div style="color: #fbbf24; margin-bottom: 12px; font-size: 18px;">★★★★★</div>
-                        <p class="testimonial-text">This platform replaced three paid courses for me. The interactive code sandboxes and deep-dive explanations make complex concepts click instantly.</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">🧑‍💻</div>
-                            <div class="testimonial-info">
-                                <h5>Arjun Mehta</h5>
-                                <p>Frontend Developer</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Card 2 -->
-                    <div class="testimonial-card" style="flex: 0 0 calc(33.333% - 16px); min-width: 300px;">
-                        <div style="color: #fbbf24; margin-bottom: 12px; font-size: 18px;">★★★★★</div>
-                        <p class="testimonial-text">The best free resource I've found for learning CSS. The 200 properties with live demos and the theme gallery are absolutely premium quality.</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">👩‍💻</div>
-                            <div class="testimonial-info">
-                                <h5>Priya Sharma</h5>
-                                <p>CS Student</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Card 3 -->
-                    <div class="testimonial-card" style="flex: 0 0 calc(33.333% - 16px); min-width: 300px;">
-                        <div style="color: #fbbf24; margin-bottom: 12px; font-size: 18px;">★★★★★</div>
-                        <p class="testimonial-text">Zero dependencies, zero setup — just open and learn. I use it offline during my commute. The progress tracking and XP system keeps me motivated daily.</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">👨‍🎓</div>
-                            <div class="testimonial-info">
-                                <h5>Ravi Kumar</h5>
-                                <p>Self-taught Developer</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Card 4 -->
-                    <div class="testimonial-card" style="flex: 0 0 calc(33.333% - 16px); min-width: 300px;">
-                        <div style="color: #fbbf24; margin-bottom: 12px; font-size: 18px;">★★★★★</div>
-                        <p class="testimonial-text">I finally understand React hooks thanks to the intuitive live examples. This beats reading the official documentation hands down!</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">👩‍🚀</div>
-                            <div class="testimonial-info">
-                                <h5>Sarah Jenkins</h5>
-                                <p>Junior Dev</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Card 5 -->
-                    <div class="testimonial-card" style="flex: 0 0 calc(33.333% - 16px); min-width: 300px;">
-                        <div style="color: #fbbf24; margin-bottom: 12px; font-size: 18px;">★★★★★</div>
-                        <p class="testimonial-text">The dark theme is gorgeous and the UI is incredibly snappy. It's a joy to use everyday. Highly recommended for beginners.</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">🥷</div>
-                            <div class="testimonial-info">
-                                <h5>David Chen</h5>
-                                <p>Software Engineer</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Card 6 -->
-                    <div class="testimonial-card" style="flex: 0 0 calc(33.333% - 16px); min-width: 300px;">
-                        <div style="color: #fbbf24; margin-bottom: 12px; font-size: 18px;">★★★★★</div>
-                        <p class="testimonial-text">As an instructor, I always point my students to LangSteps. It is comprehensive, well-structured, and easy to follow.</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">👨‍🏫</div>
-                            <div class="testimonial-info">
-                                <h5>Michael Roberts</h5>
-                                <p>Bootcamp Instructor</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div style="display: flex; justify-content: center; gap: 8px; margin-top: 16px;" id="carouselDots">
-                    <!-- Dots will be injected by JS -->
-                </div>
-            </div>
-
-            <script>
-                document.addEventListener('DOMContentLoaded', () => {
-                    const carousel = document.getElementById('testimonialCarousel');
-                    const cards = carousel.children;
-                    const dotsContainer = document.getElementById('carouselDots');
-                    let currentIndex = 0;
-                    const totalCards = cards.length;
-                    const cardsToShow = window.innerWidth < 768 ? 1 : (window.innerWidth < 1024 ? 2 : 3);
-                    const totalDots = Math.ceil(totalCards / cardsToShow);
-                    let autoScrollInterval;
-
-                    // Create dots
-                    for (let i = 0; i < totalDots; i++) {
-                        const dot = document.createElement('button');
-                        dot.style.width = '12px';
-                        dot.style.height = '12px';
-                        dot.style.borderRadius = '50%';
-                        dot.style.border = 'none';
-                        dot.style.background = i === 0 ? 'var(--accent1)' : 'var(--border)';
-                        dot.style.cursor = 'pointer';
-                        dot.style.transition = 'all 0.3s';
-                        dot.addEventListener('click', () => goToSlide(i));
-                        dotsContainer.appendChild(dot);
-                    }
-
-                    function updateDots() {
-                        Array.from(dotsContainer.children).forEach((dot, idx) => {
-                            dot.style.background = idx === currentIndex ? 'var(--accent1)' : 'var(--border)';
-                            dot.style.transform = idx === currentIndex ? 'scale(1.2)' : 'scale(1)';
-                        });
-                    }
-
-                    function goToSlide(index) {
-                        currentIndex = index;
-                        const percentage = -(currentIndex * 100);
-                        carousel.style.transform = `translateX(${percentage}%)`;
-                        updateDots();
-                    }
-
-                    function nextSlide() {
-                        currentIndex = (currentIndex + 1) % totalDots;
-                        goToSlide(currentIndex);
-                    }
-
-                    function startAutoScroll() {
-                        autoScrollInterval = setInterval(nextSlide, 4000);
-                    }
-
-                    function stopAutoScroll() {
-                        clearInterval(autoScrollInterval);
-                    }
-
-                    startAutoScroll();
-
-                    carousel.addEventListener('mouseenter', stopAutoScroll);
-                    carousel.addEventListener('mouseleave', startAutoScroll);
-                });
-            </script>
-        </section>
+        <!-- Learner feedback is not displayed without verified, permissioned testimonials. -->
 
         <!-- LIVE CODE PREVIEW SECTION -->
         <section class="features-section" style="padding-top: 50px;">
@@ -2810,23 +2593,12 @@
         </div>
     </section>
 
-    <!-- 10c. NEWSLETTER SECTION -->
-    <section class="newsletter-section">
-        <div class="newsletter-card">
-            <h3>📬 Stay Updated</h3>
-            <p>Get notified when new modules, concepts, and features are added to the platform.</p>
-            <form class="newsletter-form" id="newsletterForm" onsubmit="return handleNewsletter(event)">
-                <input type="email" id="newsletterEmail" placeholder="your@email.com" required aria-label="Email address">
-                <button type="submit">Subscribe</button>
-            </form>
-            <p class="newsletter-success" id="newsletterSuccess">✅ You're subscribed! Thank you for joining.</p>
-        </div>
-    </section>
+    <!-- Subscription form removed: local browser storage cannot subscribe learners to updates. -->
 
     <!-- 11. PREMIUM 4-COLUMN FOOTER -->
     <footer id="support">
         <div class="footer-container">
-            <div class="footer-grid">
+            <div class="ls-quick-links"><a href="languages.html">Languages</a><a href="learning-paths.html">Learning paths</a><a href="search.html">Search lessons</a><a href="api-reference.html">References</a><a href="progress-dashboard.html">Progress dashboard</a></div><div class="footer-grid">
                 <!-- Column 1: Brand -->
                 <div class="footer-col footer-brand">
                     <h4><span class="logo-icon">{ }</span> LangSteps</h4>
@@ -3054,90 +2826,29 @@
                 }, 500);
             }, 1500);
 
-            // Generate Particles
-            const particlesContainer = document.getElementById('particles-container');
-            const colors = ['#6c63ff', '#3ecfcf', '#bf5af2', '#f8fafc', '#3b82f6'];
-
-            for (let i = 0; i < 40; i++) {
-                const particle = document.createElement('div');
-                particle.classList.add('particle');
-
-                // Random properties
-                const size = Math.random() * 8 + 2; // 2px to 10px
-                const left = Math.random() * 100; // 0% to 100%
-                const animDuration = Math.random() * 15 + 10; // 10s to 25s
-                const delay = Math.random() * 10; // 0s to 10s
-                const color = colors[Math.floor(Math.random() * colors.length)];
-
-                particle.style.width = `${size}px`;
-                particle.style.height = `${size}px`;
-                particle.style.left = `${left}%`;
-                particle.style.animationDuration = `${animDuration}s`;
-                particle.style.animationDelay = `${delay}s`;
-                particle.style.backgroundColor = color;
-
-                // Random opacity
-                particle.style.opacity = Math.random() * 0.5 + 0.1;
-
-                particlesContainer.appendChild(particle);
-            }
+            /* Decorative particles removed. */
         });
 
-        // Typing Effect for Hero Subtitle
-        const typingElement = document.getElementById('typing-text');
-        const phrases = [
-            '10 Programming Learning Paths',
-            'Go, SQL & C# Guided Lessons',
-            'Live Code Sandboxes',
-            'Zero Dependencies'
-        ];
-
-        let phraseIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        let typingSpeed = 100;
-
-        function typeEffect() {
-            const currentPhrase = phrases[phraseIndex];
-
-            if (isDeleting) {
-                typingElement.textContent = currentPhrase.substring(0, charIndex - 1);
-                charIndex--;
-                typingSpeed = 50;
-            } else {
-                typingElement.textContent = currentPhrase.substring(0, charIndex + 1);
-                charIndex++;
-                typingSpeed = 100;
-            }
-
-            if (!isDeleting && charIndex === currentPhrase.length) {
-                isDeleting = true;
-                typingSpeed = 2000; // Pause at end of word
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                phraseIndex = (phraseIndex + 1) % phrases.length;
-                typingSpeed = 500; // Pause before new word
-            }
-
-            setTimeout(typeEffect, typingSpeed);
-        }
-
-        // Start typing effect after splash screen
-        setTimeout(typeEffect, 1500);
+        /* Static educational introduction. */
 
         // Mobile Hamburger Toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileNav = document.getElementById('mobileNav');
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
+        const setMobileOpen = (open) => {
+            mobileNav.classList.toggle('active', open);
+            mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        };
         mobileMenuBtn.addEventListener('click', () => {
-            mobileNav.classList.toggle('active');
+            setMobileOpen(!mobileNav.classList.contains('active'));
         });
-
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileNav.classList.remove('active');
-            });
+        mobileLinks.forEach(link => link.addEventListener('click', () => setMobileOpen(false)));
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && mobileNav.classList.contains('active')) {
+                setMobileOpen(false);
+                mobileMenuBtn.focus();
+            }
         });
 
         // Scroll Events (Navbar styling, Scroll-To-Top)
@@ -3330,33 +3041,8 @@
         }
     }
 
-    // Newsletter Signup (localStorage-based)
-    function handleNewsletter(e) {
-        e.preventDefault();
-        const email = document.getElementById('newsletterEmail').value.trim();
-        if (!email) return false;
-        const subscribers = JSON.parse(localStorage.getItem('wdm-subscribers') || '[]');
-        if (!subscribers.includes(email)) {
-            subscribers.push(email);
-            localStorage.setItem('wdm-subscribers', JSON.stringify(subscribers));
-        }
-        document.getElementById('newsletterForm').style.display = 'none';
-        document.getElementById('newsletterSuccess').style.display = 'block';
-        return false;
-    }
-
-    // Check if already subscribed
-    (function() {
-        const subscribers = JSON.parse(localStorage.getItem('wdm-subscribers') || '[]');
-        if (subscribers.length > 0) {
-            const form = document.getElementById('newsletterForm');
-            const success = document.getElementById('newsletterSuccess');
-            if (form && success) {
-                form.style.display = 'none';
-                success.style.display = 'block';
-            }
-        }
-    })();
+    // The legacy local-only subscription form was removed. We do not retain
+    // learner email addresses without a real subscription and consent workflow.
 
     // Cookie/localStorage Consent Banner
     (function() {

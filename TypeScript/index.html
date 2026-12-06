@@ -75,9 +75,10 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/addon/dialog/dialog.min.js"></script>
 
 <link rel="stylesheet" href="../online-status.css">
+<link rel="stylesheet" href="../site/study.css">
 </head>
 
-<body>
+<body class="ls-legacy">
   <!-- Splash Screen -->
   <div id="splash-screen">
     <img src="../splash.png" alt="LangSteps Logo" class="splash-logo">
@@ -172,6 +173,7 @@
 
   <!-- MAIN -->
   <main id="mainWrap" role="main">
+<nav class="ls-course-links" aria-label="Study workspace"><strong>TypeScript</strong><a href="../languages.html">Languages</a><a href="../learning-paths.html">Learning paths</a><a href="../search.html">Search</a><a href="../quiz.html">Practice</a><a href="../offline-library.html">Offline reading</a></nav>
     <button id="sbOpen" onclick="toggleSidebar()" aria-label="Open navigation sidebar" aria-expanded="false">☰</button>
     <button class="top-donate-btn" onclick="openDonate()"
       style="position: absolute; top: 16px; right: 20px; z-index: 999;">❤️ Donate</button>

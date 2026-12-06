@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "rootDir": "./src/site",
+    "outDir": "./site",
+    "strict": true,
+    "noEmitOnError": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/site/reader.ts",
+    "src/site/discovery.ts",
+    "src/site/theme-init.ts",
+    "src/site/highlight.ts",
+    "src/site/concept-search.ts"
+  ]
+}

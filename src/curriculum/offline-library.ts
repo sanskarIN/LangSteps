@@ -11,7 +11,7 @@
     external: boolean;
   }
 
-  const shared = ['online-status.css', 'online-status.js', 'splash.png'];
+  const shared = ['online-status.css', 'online-status.js', 'splash.png', 'site/study.css'];
   const legacy = (slug: string, title: string, extra: string[] = [], external = true): Course => ({
     slug: slug.toLowerCase(),
     title,
@@ -25,7 +25,7 @@
       `${slug}/index.html`, `${slug}/data.js`,
       'curriculum/learning.css', 'curriculum/progress.js',
       'curriculum/navigation.js', 'curriculum/learning.js',
-      'curriculum/offline-register.js', ...shared
+      'curriculum/offline-register.js', 'site/theme-init.js', 'site/reader.js', 'site/highlight.js', ...shared
     ],
     external: false
   });

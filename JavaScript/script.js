@@ -1637,16 +1637,16 @@ function renderSidebar() {
     else if (filter !== 'ALL') filtered = filtered.filter(t => t.badge === filter);
 
     nav.innerHTML = filtered.map((t, i) => `
-        <div class="sb-item ${currentTag && currentTag.id === t.id ? 'active' : ''} ${masteredTags.has(t.id) ? 'mastered' : ''}"
+        <button type="button" class="sb-item ${currentTag && currentTag.id === t.id ? 'active' : ''} ${masteredTags.has(t.id) ? 'mastered' : ''}"
              onclick="loadTag('${t.id}')" data-id="${t.id}" title="${t.title}">
             <span class="sb-num">${i + 1}</span>
             <span class="sb-emoji">${t.emoji || '⚡'}</span>
             <span class="sb-title">${t.title}</span>
-            <div class="sb-badges">
+            <span class="sb-badges">
                 ${masteredTags.has(t.id) ? '<span class="sb-check">✅</span>' : ''}
                 ${favoriteTags.has(t.id) ? '<span class="sb-fav">⭐</span>' : ''}
-            </div>
-        </div>
+            </span>
+        </button>
     `).join('');
 }
 
@@ -1775,7 +1775,7 @@ function init() {
     setupEventListeners();
 
     if (TAGS.length > 0) {
-        loadTag(TAGS[0].id);
+        loadTag((TAGS.find(t => t.id === readLegacyHash()) || TAGS[0]).id);
     }
 }
 
@@ -1839,6 +1839,9 @@ function buildContentArea() {
 function loadTag(id) {
     currentTag = TAGS.find(t => t.id === id);
     if (!currentTag) return;
+    // Keep selected concept URLs shareable without triggering a page reload.
+    const targetHash = '#' + encodeURIComponent(id);
+    if (window.location.hash !== targetHash) window.history.replaceState(null, '', targetHash);
 
     // Dismiss sidebar drawer on selection so content is fully viewable
     const sb = document.getElementById('sidebar');
@@ -2225,3 +2228,13 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Code optimized and documented by Sanskar Developer
+
+/** Fragment navigation for static search and browser history. */
+function readLegacyHash() {
+    try { return decodeURIComponent(window.location.hash.slice(1)); }
+    catch { return ''; }
+}
+window.addEventListener('hashchange', () => {
+    const lesson = TAGS.find(t => t.id === readLegacyHash());
+    if (lesson) loadTag(lesson.id);
+});

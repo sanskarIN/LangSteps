@@ -1877,14 +1877,15 @@ function renderSidebar() {
         nav.appendChild(header);
 
         catTags.forEach(tag => {
-            const el = document.createElement('div');
+            const el = document.createElement('button');
+            el.type = 'button';
             el.className = 'sb-tag' + (masteredTags.has(tag.id) ? ' mastered' : '') + (currentTag && currentTag.id === tag.id ? ' active' : '');
             el.dataset.id = tag.id;
             el.innerHTML = `
                 <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${masteredTags.has(tag.id) ? '✅ ' : ''}${tag.title}</span>
                 <span style="font-size:0.7rem;opacity:0.5;">${tag.xp}xp</span>
             `;
-            el.style.cssText = 'display:flex;align-items:center;padding:10px 16px;cursor:pointer;font-size:0.88rem;color:var(--text);transition:all 0.2s;border-left:3px solid transparent;gap:8px;';
+            el.style.cssText = 'display:flex;align-items:center;padding:10px 16px;cursor:pointer;font-size:0.88rem;color:var(--text);transition:all 0.2s;border-left:3px solid transparent;gap:8px;width:100%;text-align:left;font-family:inherit;background:transparent;';
             if (currentTag && currentTag.id === tag.id) {
                 el.style.background = 'color-mix(in srgb, var(--accent) 12%, transparent)';
                 el.style.borderLeftColor = 'var(--accent)';
@@ -2008,7 +2009,7 @@ function init() {
     }
 
     setupEventListeners();
-    loadTag(TAGS[0].id);
+    loadTag((TAGS.find(t => t.id === readLegacyHash()) || TAGS[0]).id);
 }
 
 function buildContentArea() {
@@ -2078,6 +2079,9 @@ function renderTags(filter = '') {
 function loadTag(id) {
     currentTag = TAGS.find(t => t.id === id);
     if (!currentTag) return;
+    // Keep selected concept URLs shareable without triggering a page reload.
+    const targetHash = '#' + encodeURIComponent(id);
+    if (window.location.hash !== targetHash) window.history.replaceState(null, '', targetHash);
 
     // Auto-close sidebar on smaller screens so the content is visible immediately
     if (window.innerWidth < 1024) {
@@ -2574,3 +2578,13 @@ if (document.readyState === 'loading') {
 }
 
 // Code optimized and documented by Sanskar Developer
+
+/** Fragment navigation for static search and browser history. */
+function readLegacyHash() {
+    try { return decodeURIComponent(window.location.hash.slice(1)); }
+    catch { return ''; }
+}
+window.addEventListener('hashchange', () => {
+    const lesson = TAGS.find(t => t.id === readLegacyHash());
+    if (lesson) loadTag(lesson.id);
+});

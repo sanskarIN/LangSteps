@@ -9,7 +9,7 @@ const script = fs.readFileSync(path.join(__dirname, '../curriculum/offline-libra
 const MiB = 1024 * 1024;
 const base = 'https://example.test/LangSteps/';
 const assets = ['HTML/index.html', 'HTML/style.css', 'HTML/script.js',
-  'online-status.css', 'online-status.js', 'splash.png'];
+  'online-status.css', 'online-status.js', 'splash.png', 'site/study.css'];
 
 class Element {
   constructor() {
@@ -85,7 +85,7 @@ async function harness(saved, downloadSize = 1) {
 }
 
 test('resume counts saved files even when they follow a missing asset', async () => {
-  const result = await harness(Object.fromEntries(assets.slice(2).map(a => [a, 5 * MiB])));
+  const result = await harness(Object.fromEntries(assets.slice(2, 6).map(a => [a, 5 * MiB])));
   assert.deepEqual(result.requested, [assets[0]]);
   assert.deepEqual(result.written, []);
   assert.equal(result.entries.size, 4);
@@ -97,7 +97,7 @@ test('resume preserves existing assets and fills a bundle within the byte budget
   assert.deepEqual(result.requested, assets.filter((_, i) => i !== 3 && i !== 5));
   assert.deepEqual(result.written, result.requested);
   assert.equal(result.entries.size, assets.length);
-  assert.match(result.status, /saved 6 local files/);
+  assert.match(result.status, /saved 7 local files/);
 });
 
 test('oversize legacy bundle is rejected before fetching or writing', async () => {
@@ -118,5 +118,5 @@ test('a complete bundle at the exact limit requires no new fetch', async () => {
   const result = await harness(Object.fromEntries(assets.map((a, i) => [a, i < 4 ? 5 * MiB : 0])));
   assert.deepEqual(result.requested, []);
   assert.deepEqual(result.written, []);
-  assert.match(result.status, /saved 6 local files/);
+  assert.match(result.status, /saved 7 local files/);
 });

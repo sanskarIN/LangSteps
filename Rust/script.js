@@ -726,6 +726,7 @@ document.addEventListener('DOMContentLoaded', () => {
         filtered.forEach(tag => {
             const li = document.createElement('li');
             li.className = 'topic-item';
+            li.dataset.id = tag.id;
             if (currentTopic && currentTopic.id === tag.id) li.classList.add('active');
             if (masteredTags.includes(tag.id)) li.classList.add('completed');
 
@@ -742,16 +743,29 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             `;
 
+            li.setAttribute('role', 'button');
+            li.setAttribute('aria-label', tag.title);
+            li.tabIndex = 0;
             li.onclick = () => selectTopic(tag, li);
+            li.onkeydown = (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    selectTopic(tag, li);
+                }
+            };
             topicList.appendChild(li);
         });
     }
 
     function selectTopic(tag, element) {
         document.querySelectorAll('.topic-item').forEach(el => el.classList.remove('active'));
-        if (element) element.classList.add('active');
+        const activeElement = element || Array.from(document.querySelectorAll('.topic-item'))
+            .find(el => el.dataset.id === tag.id);
+        if (activeElement) activeElement.classList.add('active');
 
         currentTopic = tag;
+        const targetHash = '#' + encodeURIComponent(tag.id);
+        if (window.location.hash !== targetHash) window.history.replaceState(null, '', targetHash);
 
         if (contentDisplay) {
             contentDisplay.innerHTML = `
@@ -1011,8 +1025,16 @@ ${stdout.join('\n')}
     updateGamification();
     renderTopics();
 
-    // Select first topic by default
-    if (TAGS.length > 0) {
-        selectTopic(TAGS[0], null);
+    // Honor direct URLs from search while keeping the existing course engine.
+    function readTopicHash() {
+        try { return decodeURIComponent(window.location.hash.slice(1)); }
+        catch { return ''; }
     }
+    if (TAGS.length > 0) {
+        selectTopic(TAGS.find(tag => tag.id === readTopicHash()) || TAGS[0], null);
+    }
+    window.addEventListener('hashchange', () => {
+        const tag = TAGS.find(entry => entry.id === readTopicHash());
+        if (tag) selectTopic(tag, null);
+    });
 });
