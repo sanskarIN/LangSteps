@@ -104,3 +104,10 @@
 .ls-resume{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1rem;background:var(--ls-paper);color:var(--ls-ink);border:1px solid var(--ls-line);border-radius:var(--ls-radius);padding:1rem;margin:0 0 1.2rem}
 .ls-home .ls-resume{max-width:var(--ls-width);margin:0 auto 1.2rem}
 .ls-resume[hidden]{display:none!important}.ls-resume div{margin-right:auto}.ls-resume p{margin:.25rem 0;color:var(--ls-muted);font-size:.9rem}.ls-resume button{min-height:44px;background:var(--ls-paper);color:var(--ls-ink);border:1px solid var(--ls-line);border-radius:6px;padding:.6rem;cursor:pointer;font:inherit}
+
+/* Code remains selectable as its original text; colors are decoration only. */
+.ls-guide .ls-syntax-keyword{color:#c4b5fd;font-weight:600}
+.ls-guide .ls-syntax-string{color:#a7f3d0}
+.ls-guide .ls-syntax-comment{color:#aab9d0;font-style:italic}
+.ls-guide .ls-syntax-number{color:#fcd34d}
+@media(forced-colors:active){.ls-guide [class^="ls-syntax-"]{color:CanvasText;font-style:normal;font-weight:normal}}

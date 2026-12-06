@@ -23,6 +23,7 @@ const CORE_ASSETS = [
     './site/study.css',
     './site/theme-init.js',
     './site/reader.js',
+    './site/highlight.js',
     './site/discovery.js',
     './languages.html',
     './learning-paths.html',
