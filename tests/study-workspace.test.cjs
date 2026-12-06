@@ -35,3 +35,12 @@ test('study pages and reader assets remain available in offline caches', () => {
   for (const f of ['src/sw.ts','sw.js']) for (const asset of ['site/study.css','site/reader.js','site/theme-init.js','site/discovery.js','languages.html','learning-paths.html','search.html']) assert.ok(read(f).includes(asset),f+': '+asset);
   for (const f of ['src/curriculum/offline-library.ts','curriculum/offline-library.js']) for (const asset of ['site/study.css','site/reader.js','site/theme-init.js']) assert.ok(read(f).includes(asset),f+': '+asset);
 });
+
+test('all ten course entry pages link to shared course discovery', () => {
+  for (const name of ['HTML','CSS','JavaScript','React','Python','TypeScript','Rust','Go','SQL','CSharp']) {
+    const html = read(name+'/index.html');
+    assert.match(html,/\.\.\/site\/study\.css/);
+    assert.match(html,/\.\.\/languages\.html/);
+    assert.match(html,/\.\.\/search\.html/);
+  }
+});

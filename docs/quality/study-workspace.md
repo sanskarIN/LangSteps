@@ -1,0 +1,13 @@
+# Study workspace modernization
+
+This branch implements an initial repository-native redesign of the homepage, three new static study pages, the Go/SQL/C# guided reading layout, and navigation and reading styles across all ten course entry pages. Existing educational data, lesson fragments, progress keys, quiz and playground runtimes are retained. The new study pages share a persistent light/dark/system theme preference; legacy themes remain independent.
+
+Search includes the ten courses, 45 guided lessons, four learning paths and thirteen existing resource pages. Individual legacy concepts remain searchable through their existing course interfaces, not global search. Study pages work as semantic linked documents even without JavaScript.
+
+The offline worker and course asset manifests now include the necessary study resources. Previously saved course snapshots may need to be refreshed. Existing storage limits and cache ownership rules are preserved.
+
+## Review gates
+
+Run npm run check and npm run test:browser on the real checkout. Review keyboard navigation, theme contrast, mobile layouts, offline caching, existing quiz and playground behavior, and screenshots before merging. No visual or performance benchmark is claimed. Full legacy lesson redesign, concept-level indexing, code highlighting, practice interface modernization, unified theme management, localization and independent accessibility/performance audits remain follow-up work.
+
+This branch is a repository-native implementation of the same design direction as the earlier local integration package, not an exact application of that ZIP. Do not apply the earlier baseline-only installer on top of this branch.
