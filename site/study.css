@@ -128,3 +128,10 @@
 .ls-home-method article h3{font:750 1.15rem/1.3 var(--ls-font);margin:.15rem 0 .65rem}
 .ls-home-method article p{color:var(--ls-muted);line-height:1.7}
 .ls-home-method article a{color:var(--ls-brand);font-weight:700}
+
+/* Legacy lesson navigation must be reachable using a keyboard. */
+.ls-legacy #sbNav button.sb-item{appearance:none;width:100%;min-height:44px;text-align:left;font:inherit;cursor:pointer;border:0}
+.ls-legacy #sbNav .sb-item-info,.ls-legacy #sbNav .sb-item-title,.ls-legacy #sbNav .sb-item-badge{display:block}
+.ls-legacy #sbNav button.sb-tag{appearance:none;min-height:44px}
+.ls-legacy .topic-item[role="button"]{cursor:pointer}
+.ls-legacy #sbNav :focus-visible,.ls-legacy .topic-item[role="button"]:focus-visible{outline:3px solid currentColor;outline-offset:2px}
