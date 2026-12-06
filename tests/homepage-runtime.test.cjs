@@ -40,3 +40,9 @@ test('homepage uses genuine learning links instead of unsupported engagement cla
   assert.doesNotMatch(html,/id="testimonialCarousel"|id="newsletterForm"|wdm-subscribers/);
   assert.doesNotMatch(html,/<div class="os-stat-value">/);
 });
+
+test('mobile navigation exposes an expanded state and keyboard close behavior', () => {
+  assert.match(html, /id="mobileMenuBtn"[^>]+aria-expanded="false"[^>]+aria-controls="mobileNav"/);
+  assert.match(html, /setMobileOpen\(false\)/);
+  assert.match(html, /event\.key === 'Escape'/);
+});
