@@ -75,6 +75,8 @@ test('syntax display preserves every code character and classifies common tokens
   assert.equal(tokenize('SELECT','SQL')[0].kind,'keyword');
   assert.equal(tokenize("'it''s'",'SQL')[0].kind,'string');
   assert.equal(tokenize('// comment','Go')[0].kind,'comment');
+  assert.equal(tokenize('/* comment */','C#')[0].kind,'comment');
+  assert.equal(tokenize('/* incomplete','Go')[0].kind,'comment');
   assert.equal(tokenize('1.5','C#')[0].kind,'number');
 });
 test('highlighting is present in each guided page and its offline asset lists', () => {

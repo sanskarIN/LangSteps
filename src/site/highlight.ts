@@ -31,6 +31,10 @@
                 const end = source.indexOf('\n', i + 2);
                 push('comment', end < 0 ? source.length : end);
             }
+            else if (start === '/' && next === '*') {
+                const end = source.indexOf('*/', i + 2);
+                push('comment', end < 0 ? source.length : end + 2);
+            }
             else if (start === '"' || start === "'" || (language === 'Go' && start === '`')) {
                 let end = i + 1;
                 while (end < source.length) {
