@@ -1910,9 +1910,11 @@
         }
     </style>
 <link rel="stylesheet" href="./online-status.css">
+<link rel="stylesheet" href="site/study.css">
 </head>
 
-<body>
+<body class="ls-home">
+<a class="ls-skip" href="#ls-home-main">Skip to content</a>
 
     <!-- 3. ANIMATED BACKGROUND -->
     <div class="bg-shapes">
@@ -1983,66 +1985,15 @@
     </nav>
 
     <!-- 7. HERO SECTION -->
-    <main>
-        <section class="hero">
-            <div class="hero-badge">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                </svg>
-                Open Source • Free Programming Education
-            </div>
+    <main id="ls-home-main" tabindex="-1">
+        <section class="hero"><div><p class="ls-kicker">Open-source programming education</p><h1>Learn programming.<br>One step at a time.</h1><p class="hero-subtitle">Build your knowledge through real courses, guided lessons, practical examples and revision tools.</p><div class="hero-ctas"><a class="ls-button" href="#modules">Start learning</a><a class="btn btn-secondary" href="quiz.html">Practice</a><a class="btn btn-secondary" href="https://github.com/sanskarIN/LangSteps">GitHub</a><button class="btn btn-secondary" type="button" onclick="openDonate()">Support</button></div></div><div class="ls-code-window"><p>Python / first_steps.py</p><pre><code>topics = ["Read", "Practice", "Review"]
 
-            <h1>Master Multi-Language Coding <br><span class="gradient-text">Like a Pro</span></h1>
+for step in topics:
+    print(step)
 
-            <div class="hero-subtitle">
-                <span id="typing-text" class="typing-text"></span>
-            </div>
-
-            <div class="hero-stats" id="stats-container">
-                <div class="stat-card">
-                    <span class="stat-value" data-target="900">0</span>
-                    <span class="stat-label">Concepts</span>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-value" data-target="10">0</span>
-                    <span class="stat-label">Modules</span>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-value" data-target="100">0</span>
-                    <span class="stat-label">% Free</span>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-value">∞</span>
-                    <span class="stat-label">Open Source</span>
-                </div>
-            </div>
-
-            <div class="hero-ctas">
-                <a href="#modules" class="btn btn-primary">Start Learning →</a>
-                <a href="https://github.com/sanskarIN/LangSteps" target="_blank"
-                    class="btn btn-secondary">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                        </polygon>
-                    </svg>
-                    Star on GitHub
-                </a>
-                <button onclick="openDonate()" class="btn btn-donate">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path>
-                        <line x1="12" y1="18" x2="12" y2="22"></line>
-                        <line x1="12" y1="2" x2="12" y2="6"></line>
-                    </svg>
-                    Donate
-                </button>
-            </div>
-        </section>
+# Read
+# Practice
+# Review</code></pre></div></section>
 
         <!-- 8. MODULES GRID -->
         <section id="modules" class="section-container">
@@ -3054,76 +3005,10 @@
                 }, 500);
             }, 1500);
 
-            // Generate Particles
-            const particlesContainer = document.getElementById('particles-container');
-            const colors = ['#6c63ff', '#3ecfcf', '#bf5af2', '#f8fafc', '#3b82f6'];
-
-            for (let i = 0; i < 40; i++) {
-                const particle = document.createElement('div');
-                particle.classList.add('particle');
-
-                // Random properties
-                const size = Math.random() * 8 + 2; // 2px to 10px
-                const left = Math.random() * 100; // 0% to 100%
-                const animDuration = Math.random() * 15 + 10; // 10s to 25s
-                const delay = Math.random() * 10; // 0s to 10s
-                const color = colors[Math.floor(Math.random() * colors.length)];
-
-                particle.style.width = `${size}px`;
-                particle.style.height = `${size}px`;
-                particle.style.left = `${left}%`;
-                particle.style.animationDuration = `${animDuration}s`;
-                particle.style.animationDelay = `${delay}s`;
-                particle.style.backgroundColor = color;
-
-                // Random opacity
-                particle.style.opacity = Math.random() * 0.5 + 0.1;
-
-                particlesContainer.appendChild(particle);
-            }
+            /* Decorative particles removed. */
         });
 
-        // Typing Effect for Hero Subtitle
-        const typingElement = document.getElementById('typing-text');
-        const phrases = [
-            '10 Programming Learning Paths',
-            'Go, SQL & C# Guided Lessons',
-            'Live Code Sandboxes',
-            'Zero Dependencies'
-        ];
-
-        let phraseIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        let typingSpeed = 100;
-
-        function typeEffect() {
-            const currentPhrase = phrases[phraseIndex];
-
-            if (isDeleting) {
-                typingElement.textContent = currentPhrase.substring(0, charIndex - 1);
-                charIndex--;
-                typingSpeed = 50;
-            } else {
-                typingElement.textContent = currentPhrase.substring(0, charIndex + 1);
-                charIndex++;
-                typingSpeed = 100;
-            }
-
-            if (!isDeleting && charIndex === currentPhrase.length) {
-                isDeleting = true;
-                typingSpeed = 2000; // Pause at end of word
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                phraseIndex = (phraseIndex + 1) % phrases.length;
-                typingSpeed = 500; // Pause before new word
-            }
-
-            setTimeout(typeEffect, typingSpeed);
-        }
-
-        // Start typing effect after splash screen
-        setTimeout(typeEffect, 1500);
+        /* Static educational introduction. */
 
         // Mobile Hamburger Toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
