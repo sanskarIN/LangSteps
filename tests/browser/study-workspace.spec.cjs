@@ -19,3 +19,19 @@ test('search reaches guided lesson and theme persists', async ({page}) => {
   await page.getByRole('button',{name:'Next lesson →'}).click();
   await expect(page.locator('[data-ls-outline] button')).toHaveCount(3);
 });
+
+test('keyboard search and local resume use genuine lesson fragments', async ({page}) => {
+  await page.goto('search.html');
+  const input = page.locator('[data-ls-query]');
+  await input.fill('variables and constants');
+  await input.press('ArrowDown');
+  await expect(page.getByRole('link',{name:'Variables and constants',exact:true})).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#lesson-content h2')).toHaveText('Variables and constants');
+  await page.goto('languages.html');
+  const resume = page.locator('[data-ls-resume]');
+  await expect(resume).toBeVisible();
+  await expect(resume.locator('a')).toHaveAttribute('href','Go/index.html#variables');
+  await resume.getByRole('button',{name:'Clear recent lesson'}).click();
+  await expect(resume).toBeHidden();
+});

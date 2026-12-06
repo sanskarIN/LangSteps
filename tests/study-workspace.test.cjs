@@ -44,3 +44,19 @@ test('all ten course entry pages link to shared course discovery', () => {
     assert.match(html,/\.\.\/search\.html/);
   }
 });
+
+test('offline registration resolves from script URL, not the current page', async () => {
+  const calls = [];
+  class Script { constructor(src) { this.src = src; } }
+  for (const page of ['https://example.test/LangSteps/search.html','https://example.test/LangSteps/Go/index.html']) {
+    let load;
+    vm.runInNewContext(read('curriculum/offline-register.js'), {
+      URL, HTMLScriptElement: Script,
+      document: { currentScript: new Script('https://example.test/LangSteps/curriculum/offline-register.js') },
+      navigator: { serviceWorker: { register: async (url, options) => calls.push([url, options.scope]) } },
+      window: { location: { href: page }, isSecureContext: true, addEventListener: (event, fn) => { if(event==='load') load=fn; } }
+    });
+    load();
+  }
+  assert.deepEqual(calls, Array.from({length:2},()=>['https://example.test/LangSteps/sw.js','https://example.test/LangSteps/']));
+});
