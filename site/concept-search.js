@@ -18,13 +18,14 @@
     let limit = 40;
     let signature = '';
     function validate(value) {
-        if (!value || value.schema !== 1 || !Array.isArray(value.entries) || value.entries.length > 3000)
+        const data = value;
+        if (!data || data.schema !== 1 || !Array.isArray(data.entries) || data.entries.length > 3000)
             throw new Error('Invalid concept index schema');
-        if (!value.entries.every(item => typeof item === 'object' && item !== null &&
+        if (!data.entries.every(item => typeof item === 'object' && item !== null &&
             allowed.has(item.course) && /^[a-z0-9_-]{1,100}$/.test(item.id) &&
             typeof item.title === 'string' && item.title.length > 0 && item.title.length <= 220))
             throw new Error('Invalid concept index entry');
-        return value.entries;
+        return data.entries;
     }
     function load() {
         if (loading || entries || failed)
@@ -32,18 +33,18 @@
         count.textContent = 'Loading indexed concepts…';
         loading = fetch('site/concept-index.json')
             .then(response => {
-                if (!response.ok)
-                    throw new Error('Concept index unavailable');
-                return response.json();
-            })
+            if (!response.ok)
+                throw new Error('Concept index unavailable');
+            return response.json();
+        })
             .then(value => {
-                entries = validate(value);
-                render();
-            })
+            entries = validate(value);
+            render();
+        })
             .catch(() => {
-                failed = true;
-                count.textContent = 'Concept search is currently unavailable. Guided lessons and other search results remain accessible.';
-            })
+            failed = true;
+            count.textContent = 'Concept search is currently unavailable. Guided lessons and other search results remain accessible.';
+        })
             .finally(() => { loading = null; });
     }
     function render() {
@@ -77,7 +78,7 @@
         }).filter(item => (!courseName || item.entry.course === courseName) &&
             terms.every(term => item.full.includes(term)));
         matching.sort((a, b) => {
-            const score = item => (item.title === query ? 8 : item.title.startsWith(query) ? 5 : item.title.includes(query) ? 3 : 0);
+            const score = (item) => (item.title === query ? 8 : item.title.startsWith(query) ? 5 : item.title.includes(query) ? 3 : 0);
             return score(b) - score(a) || a.order - b.order;
         });
         const visible = matching.slice(0, limit);
