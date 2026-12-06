@@ -743,7 +743,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             `;
 
+            li.setAttribute('role', 'button');
+            li.setAttribute('aria-label', tag.title);
+            li.tabIndex = 0;
             li.onclick = () => selectTopic(tag, li);
+            li.onkeydown = (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    selectTopic(tag, li);
+                }
+            };
             topicList.appendChild(li);
         });
     }

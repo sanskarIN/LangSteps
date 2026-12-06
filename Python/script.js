@@ -977,15 +977,16 @@ function renderSidebar(searchQuery = '') {
   filtered.forEach(tag => {
     const isMastered = masteredTags.includes(tag.id);
     const isActive = tag.id === currentConceptId;
-    const item = document.createElement('div');
+    const item = document.createElement('button');
+    item.type = 'button';
     item.className = `sb-item ${isActive ? 'active' : ''} ${isMastered ? 'mastered' : ''}`;
     item.id = `nav-${tag.id}`;
     item.innerHTML = `
       <span class="sb-item-emoji">${tag.emoji}</span>
-      <div class="sb-item-info">
-        <div class="sb-item-title">${tag.title}</div>
-        <div class="sb-item-badge">${tag.badge}</div>
-      </div>
+      <span class="sb-item-info">
+        <span class="sb-item-title">${tag.title}</span>
+        <span class="sb-item-badge">${tag.badge}</span>
+      </span>
       ${isMastered ? '<span class="sb-check" title="Mastered">✓</span>' : ''}
     `;
     item.onclick = () => {

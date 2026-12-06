@@ -1877,14 +1877,15 @@ function renderSidebar() {
         nav.appendChild(header);
 
         catTags.forEach(tag => {
-            const el = document.createElement('div');
+            const el = document.createElement('button');
+            el.type = 'button';
             el.className = 'sb-tag' + (masteredTags.has(tag.id) ? ' mastered' : '') + (currentTag && currentTag.id === tag.id ? ' active' : '');
             el.dataset.id = tag.id;
             el.innerHTML = `
                 <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${masteredTags.has(tag.id) ? '✅ ' : ''}${tag.title}</span>
                 <span style="font-size:0.7rem;opacity:0.5;">${tag.xp}xp</span>
             `;
-            el.style.cssText = 'display:flex;align-items:center;padding:10px 16px;cursor:pointer;font-size:0.88rem;color:var(--text);transition:all 0.2s;border-left:3px solid transparent;gap:8px;';
+            el.style.cssText = 'display:flex;align-items:center;padding:10px 16px;cursor:pointer;font-size:0.88rem;color:var(--text);transition:all 0.2s;border-left:3px solid transparent;gap:8px;width:100%;text-align:left;font-family:inherit;background:transparent;';
             if (currentTag && currentTag.id === tag.id) {
                 el.style.background = 'color-mix(in srgb, var(--accent) 12%, transparent)';
                 el.style.borderLeftColor = 'var(--accent)';
