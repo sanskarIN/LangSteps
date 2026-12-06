@@ -1,0 +1,32 @@
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const root = path.resolve(__dirname, '..');
+const read = name => fs.readFileSync(path.join(root,name),'utf8');
+test('all ten existing course routes appear in the directory', () => {
+  const page = read('languages.html');
+  for (const name of ['HTML','CSS','JavaScript','React','Python','TypeScript','Rust','Go','SQL','CSharp']) assert.ok(page.includes('href="'+name+'/index.html"'));
+});
+test('search includes every guided lesson with its original fragment', () => {
+  const search = read('search.html');
+  for (const name of ['Go','SQL','CSharp']) {
+    const course = JSON.parse(read(name+'/data.js').match(/^window\.LANGSTEPS_COURSE\s*=\s*(\{[\s\S]*\})\s*;\s*$/)[1]);
+    for (const lesson of course.lessons) assert.ok(search.includes('href="'+name+'/index.html#'+encodeURIComponent(lesson.id)+'"'));
+  }
+  assert.equal((search.match(/<li data-ls-item/g)||[]).length,72);
+});
+test('study pages have local routes, landmarks and valid runtime syntax', () => {
+  for (const page of ['languages.html','learning-paths.html','search.html']) {
+    const html = read(page);
+    assert.match(html,/id="study-main"/);
+    assert.match(html,/aria-current="page"/);
+    for (const [,ref] of html.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)) {
+      if (/^[a-z]+:/i.test(ref)) continue;
+      assert.ok(fs.existsSync(path.resolve(root,ref)),page+': '+ref);
+    }
+  }
+  for (const f of ['site/discovery.js','site/reader.js','site/theme-init.js']) assert.doesNotThrow(()=>new vm.Script(read(f)));
+});
