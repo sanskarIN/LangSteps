@@ -2008,7 +2008,7 @@ function init() {
     }
 
     setupEventListeners();
-    loadTag(TAGS[0].id);
+    loadTag((TAGS.find(t => t.id === readLegacyHash()) || TAGS[0]).id);
 }
 
 function buildContentArea() {
@@ -2078,6 +2078,9 @@ function renderTags(filter = '') {
 function loadTag(id) {
     currentTag = TAGS.find(t => t.id === id);
     if (!currentTag) return;
+    // Keep selected concept URLs shareable without triggering a page reload.
+    const targetHash = '#' + encodeURIComponent(id);
+    if (window.location.hash !== targetHash) window.history.replaceState(null, '', targetHash);
 
     // Auto-close sidebar on smaller screens so the content is visible immediately
     if (window.innerWidth < 1024) {
@@ -2574,3 +2577,13 @@ if (document.readyState === 'loading') {
 }
 
 // Code optimized and documented by Sanskar Developer
+
+/** Fragment navigation for static search and browser history. */
+function readLegacyHash() {
+    try { return decodeURIComponent(window.location.hash.slice(1)); }
+    catch { return ''; }
+}
+window.addEventListener('hashchange', () => {
+    const lesson = TAGS.find(t => t.id === readLegacyHash());
+    if (lesson) loadTag(lesson.id);
+});
