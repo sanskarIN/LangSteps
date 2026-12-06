@@ -11,3 +11,6 @@ The offline worker and course asset manifests now include the necessary study re
 Run npm run check and npm run test:browser on the real checkout. Review keyboard navigation, theme contrast, mobile layouts, offline caching, existing quiz and playground behavior, and screenshots before merging. No visual or performance benchmark is claimed. Full legacy lesson redesign, concept-level indexing, code highlighting, practice interface modernization, unified theme management, localization and independent accessibility/performance audits remain follow-up work.
 
 This branch is a repository-native implementation of the same design direction as the earlier local integration package, not an exact application of that ZIP. Do not apply the earlier baseline-only installer on top of this branch.
+
+## Follow-up implementation
+The discovery, reader and theme scripts now have strict TypeScript sources, checked-in compiler output and a CI regeneration gate. Search supports arrow-key navigation and Escape. The homepage and directory provide a locally stored resume link for the most recently displayed guided lesson and a clear control. The offline registration script derives the worker URL from the loaded script, so it works under the repository prefix on both root and nested pages. These improvements still require real browser CI verification.

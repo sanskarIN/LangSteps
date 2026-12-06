@@ -99,3 +99,8 @@
 .ls-legacy #content th,.ls-legacy #content td{padding:.6rem .75rem}
 @media(max-width:560px){.ls-course-links strong{width:100%}.ls-course-links{gap:.15rem .75rem;padding:.6rem}}
 @media(prefers-reduced-motion:reduce){.ls-course-links *{transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Resume is opt-in through browsing; clear only the recent lesson key. */
+.ls-resume{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1rem;background:var(--ls-paper);color:var(--ls-ink);border:1px solid var(--ls-line);border-radius:var(--ls-radius);padding:1rem;margin:0 0 1.2rem}
+.ls-home .ls-resume{max-width:var(--ls-width);margin:0 auto 1.2rem}
+.ls-resume[hidden]{display:none!important}.ls-resume div{margin-right:auto}.ls-resume p{margin:.25rem 0;color:var(--ls-muted);font-size:.9rem}.ls-resume button{min-height:44px;background:var(--ls-paper);color:var(--ls-ink);border:1px solid var(--ls-line);border-radius:6px;padding:.6rem;cursor:pointer;font:inherit}
