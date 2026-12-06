@@ -6994,3 +6994,12 @@ try {
   document.querySelector("header").style.display = "block";
 }
 // Code optimized and documented by Sanskar Developer
+
+// Restore direct fragments after dynamically rendering document sections.
+window.addEventListener('load', () => {
+    let id = '';
+    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
+    if (!id) return;
+    const section = document.getElementById(id);
+    if (section && section.closest('#content')) section.scrollIntoView({ block: 'start' });
+});
