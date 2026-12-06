@@ -28,3 +28,14 @@ test('source parser rejects malformed or missing concept collections', () => {
   assert.throws(()=>extractLegacy('const items = [];','Fake'),/has no TAGS data/);
   assert.throws(()=>extractLegacy('const TAGS = [{ id: "foo", title: "oops"', 'Fake'),/Unbalanced TAGS/);
 });
+
+test('global concept search is loaded on demand and its UI never inserts result HTML', () => {
+  const html=fs.readFileSync(path.join(root,'search.html'),'utf8');
+  const source=fs.readFileSync(path.join(root,'site/concept-search.js'),'utf8');
+  assert.match(html,/data-ls-concepts/);
+  assert.match(html,/data-ls-concept-course/);
+  assert.match(html,/src="site\/concept-search\.js"/);
+  assert.match(source,/fetch\('site\/concept-index\.json'\)/);
+  assert.match(source,/link\.textContent = entry\.title/);
+  assert.doesNotMatch(source,/innerHTML|eval\(/);
+});

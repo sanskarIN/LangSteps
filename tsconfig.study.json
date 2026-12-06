@@ -17,6 +17,7 @@
     "src/site/reader.ts",
     "src/site/discovery.ts",
     "src/site/theme-init.ts",
-    "src/site/highlight.ts"
+    "src/site/highlight.ts",
+    "src/site/concept-search.ts"
   ]
 }

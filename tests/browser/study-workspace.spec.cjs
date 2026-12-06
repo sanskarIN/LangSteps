@@ -35,3 +35,15 @@ test('keyboard search and local resume use genuine lesson fragments', async ({pa
   await resume.getByRole('button',{name:'Clear recent lesson'}).click();
   await expect(resume).toBeHidden();
 });
+
+test('source-backed concept search navigates to a real legacy lesson', async ({page}) => {
+  await page.goto('search.html');
+  await page.locator('[data-ls-query]').fill('borrowing');
+  const results = page.locator('[data-ls-concepts] li');
+  await expect(results.first()).toBeVisible();
+  await expect(page.locator('[data-ls-concept-count]')).toContainText('concept results');
+  await page.locator('[data-ls-concept-course]').selectOption('Rust');
+  await expect(results.first()).toContainText('Rust');
+  await results.first().locator('a').click();
+  await expect(page).toHaveURL(/\/Rust\/index\.html#rust-/);
+});

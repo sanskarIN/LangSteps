@@ -111,3 +111,13 @@
 .ls-guide .ls-syntax-comment{color:#aab9d0;font-style:italic}
 .ls-guide .ls-syntax-number{color:#fcd34d}
 @media(forced-colors:active){.ls-guide [class^="ls-syntax-"]{color:CanvasText;font-style:normal;font-weight:normal}}
+
+/* Source-backed concepts are requested only when learners search. */
+.ls-concept-search{padding:1.5rem 0;margin-top:2rem;border-top:1px solid var(--ls-line)}
+.ls-concept-search > p{max-width:72ch;color:var(--ls-muted)}
+.ls-concept-search label{display:inline-block;font-weight:650;margin-right:.8rem}
+.ls-concept-search select,.ls-concept-search button{min-height:44px;font:inherit;color:var(--ls-ink);background:var(--ls-paper);border:1px solid var(--ls-line);padding:.6rem .85rem;border-radius:6px}
+.ls-concept-search button{cursor:pointer;font-weight:700}
+.ls-concept-search .ls-results h3{font-size:1.05rem;margin:.45rem 0 0;line-height:1.45}
+.ls-concept-search .ls-results a{overflow-wrap:anywhere}
+.ls-concept-search [hidden]{display:none!important}
